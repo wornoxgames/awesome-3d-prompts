@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.2.md) · 9 ページ中 3 ページ目 · [次へ →](catalog.ja.4.md)
 
+### [Three.jsで作る屋根ライダー付き自動運転SUVモデルの回転表示](https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Three.jsで作る屋根ライダー付き自動運転SUVモデルの回転表示"></a>
+
+**GPT-6 Astra** · アセット · 作者 [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
+
+Fable 5.1と比較されたGPT-6 Astraが、屋根にライダーを載せた白い自動運転SUVをThree.jsで生成。ただし再現度は不十分とのことです。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+3d model of Waymo Jaguar i-Pace using three js
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/HarshithLucky3/status/2101325346427842909)
+
+---
+
 ### [はちまき猫が手を受け流すカンフー動画、Blenderモーション参照付き](https://wandy3d.com/ja/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606.webp" width="640" alt="はちまき猫が手を受け流すカンフー動画、Blenderモーション参照付き"></a>
@@ -1122,27 +1143,6 @@ Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small i
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/givros/status/2097343467026289039)
-
----
-
-### [天壇・祈年殿の3Dモデルと分解表示を備えた Three.js ページ](https://wandy3d.com/ja/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="天壇・祈年殿の3Dモデルと分解表示を備えた Three.js ページ"></a>
-
-**GPT-6 Astra** · インタラクティブ · 作者 [govin.eth \| G哥](https://x.com/goan999999) · 2026-09-08
-
-GPT-6 Astra が祈年殿を Three.js でモデリングし、屋根や柱を分解して見せるアニメ付きの紹介ページに仕上げました。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build a single-page web showcase for a 3D model of a traditional Chinese circular temple hall, the Hall of Prayer for Good Harvests, using Three.js. Model a three-tier white marble base, a ring of red pillars and a triple-eave conical roof in deep blue tiles with gold trim and a gilded finial. Place it on a pale misty background with soft stylized rounded trees around it. Add elegant overlay typography with the Chinese hall name as a large title, a short subtitle and a small bottom toolbar of buttons. Let the model rotate slowly, and include an exploded view button that lifts the roof layers and pillars apart, then reassembles them smoothly. Keep the look calm, light and editorial. Deliver everything as one self-contained HTML file. Done when the model reads clearly as the temple, the exploded animation plays both ways and the page looks polished at desktop size.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/goan999999/status/2097323734504017936)
 
 ---
 

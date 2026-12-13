@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.4.md) · page 5 of 9 · [Next →](catalog.en.6.md)
 
+### [Cinematic Blender dragon on a lava-cracked rock, rendered via Python](https://wandy3d.com/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434.webp" width="640" alt="Cinematic Blender dragon on a lava-cracked rock, rendered via Python"></a>
+
+**GPT-6 Astra** · Animation · by [Sarang Borude](https://x.com/doomdave) · 2026-09-05
+
+GPT-6 Astra scripted headless Blender to build a horned dragon and render a 10-second clip with close-ups, side and front camera moves.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a ten-second cinematic render of a dragon using Blender in headless mode, driven entirely by Python scripts, and work from a reference image of the creature. Model a dark, scaled dragon with horns, a long tail and large membrane wings, standing on a rocky ledge cracked with glowing orange lava veins. Set it in a misty, dim mountain landscape with moody lighting and warm glow from the cracks. Animate the camera through several different moves: a wide establishing shot, a close-up of the head with its eye and teeth, a side view of the full body, a rear three-quarter view and a final front-facing shot with wings spread. Render to a video file. Expect several iterations: check frames, fix proportions, materials and camera paths, and re-render. Done means a smooth ten-second clip with varied camera angles where the dragon matches the reference and the lava lighting reads clearly.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/doomdave/status/2096335588727349434)
+
+---
+
 ### [Lisbon Terreiro do Paço square recreated in Blender with camera flight](https://wandy3d.com/prompts/lisbon-terreiro-do-paco-square-recreated-in-blender-with-2096298425914450021?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/lisbon-terreiro-do-paco-square-recreated-in-blender-with-2096298425914450021?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/lisbon-terreiro-do-paco-square-recreated-in-blender-with-2096298425914450021.webp" width="640" alt="Lisbon Terreiro do Paço square recreated in Blender with camera flight"></a>
@@ -1062,27 +1083,6 @@ Build a single self-contained HTML file with raw WebGL and GLSL, no libraries, t
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/yume_arasaki/status/2096040448477515874)
-
----
-
-### [Explorable 3D Taj Mahal you can walk through in first person](https://wandy3d.com/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798.webp" width="640" alt="Explorable 3D Taj Mahal you can walk through in first person"></a>
-
-**GPT-6 Astra** · Scenes · by [vikas sabbi](https://x.com/vikassabbi) · 2026-09-05
-
-A comparison: GPT-6 Astra, Claude Fable 5.1 and Muse Spark 1.3 each recreated the Taj Mahal as a walkable 3D scene. Astra's version is shown here.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build an explorable 3D recreation of the Taj Mahal that runs in the browser. Use Three.js and deliver a self-contained project that opens with one command. Show the white marble mausoleum with its central dome, four minarets, arched portals and inlaid facade detail, set on a raised platform with wide steps. Add a long reflecting pool down the middle, a flanking garden with tall dark cypress trees and red sandstone paths, and red gatehouse walls in the distance. Use a bright clear sky and soft daylight. Provide first-person walking controls with mouse look and WASD, simple collision so the visitor cannot leave the grounds, and the ability to walk up the steps and into the entrance arch. Keep proportions faithful to the real monument. It is done when a visitor can walk from the gate along the pool, climb to the platform and inspect the facade up close without glitches.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/vikassabbi/status/2096035962824335798)
 
 ---
 

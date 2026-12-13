@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.8.md) · страница 9 из 9
 
+### [Воксельная анимация гола с табло и конфетти на Three.js](https://wandy3d.com/ru/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Воксельная анимация гола с табло и конфетти на Three.js"></a>
+
+**Qwen3.8-Max-Preview** · Анимация · автор [Thành](https://x.com/Zmthanh) · 2026-07-20
+
+Сравнение: Qwen3.8-Max-Preview, названная победителем, и Fable 5 по одному промпту сделали воксельную сцену гола с баннером GOAL.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/Zmthanh/status/2079198084689723560)
+
+---
+
 ### [Просмотр пассажирского самолёта на Three.js с прогулкой по салону](https://wandy3d.com/ru/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132.webp" width="640" alt="Просмотр пассажирского самолёта на Three.js с прогулкой по салону"></a>

@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.8.md) · page 9 of 9
 
+### [Voxel soccer goal animation with a scoreboard and confetti in Three.js](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Voxel soccer goal animation with a scoreboard and confetti in Three.js"></a>
+
+**Qwen3.8-Max-Preview** · Animation · by [Thành](https://x.com/Zmthanh) · 2026-07-20
+
+A comparison: Qwen3.8-Max-Preview, named the winner, and Fable 5 each turned one prompt into a voxel soccer goal scene with a GOAL banner.
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Zmthanh/status/2079198084689723560)
+
+---
+
 ### [Three.js airliner viewer with a walkable passenger cabin](https://wandy3d.com/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132.webp" width="640" alt="Three.js airliner viewer with a walkable passenger cabin"></a>

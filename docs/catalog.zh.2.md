@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.1.md) · 第 2 页，共 9 页 · [下一页 →](catalog.zh.3.md)
 
+### [可漫游的3D宝塔：樱花、群山与夜间模式](https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="可漫游的3D宝塔：樱花、群山与夜间模式"></a>
+
+**Claude Opus 5.5** · 场景 · 作者 [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
+
+Claude Opus 5.5仅凭一行提示词生成了可内外漫游的低多边形宝塔，夜间模式会点亮灯笼。
+
+<details>
+<summary>提示词</summary>
+
+```text
+Implement code to be able to navigate in a pagoda in 3D.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/BuildFastWithAI/status/2103483174957597035)
+
+---
+
 ### [一句话在Blender中生成的毛茸茸豚鼠](https://wandy3d.com/zh/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544.webp" width="640" alt="一句话在Blender中生成的毛茸茸豚鼠"></a>
@@ -1746,27 +1767,6 @@ Build an interactive 3D diorama of a tropical dinosaur island as one self-contai
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/vib3coded/status/2101570806702559235)
-
----
-
-### [Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示](https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示"></a>
-
-**GPT-6 Astra** · 资产 · 作者 [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
-
-GPT-6 Astra（与 Fable 5.1 对比测试）用 Three.js 做出带车顶激光雷达的白色自动驾驶 SUV，作者认为还原度不足。
-
-<details>
-<summary>提示词</summary>
-
-```text
-3d model of Waymo Jaguar i-Pace using three js
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/HarshithLucky3/status/2101325346427842909)
 
 ---
 

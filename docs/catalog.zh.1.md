@@ -6,6 +6,27 @@
 
 第 1 页，共 9 页 · [下一页 →](catalog.zh.2.md)
 
+### [光影电影感十足的废弃室内泳池](https://wandy3d.com/zh/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417.webp" width="640" alt="光影电影感十足的废弃室内泳池"></a>
+
+**GPT-6.3 Astra** · 场景 · 作者 [Thomas Ricouard](https://x.com/Dimillian) · 2026-12-12
+
+GPT-6.3 Astra打造了浏览器漫游场景Afterlight：阳光穿过窗户，照亮布满涂鸦的废弃泳池内部。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a browser-based 3D environment that recreates an abandoned indoor swimming pool. Use a first-person camera moving through the empty, decaying space, with tall arched windows, worn walls, graffiti, scattered debris, and a shallow reflective pool. Focus on cinematic global illumination: strong warm sunlight should stream through the windows and form bright beams and reflections against a cool, shadowy interior. Use a subdued palette of weathered stone, faded green and blue paint, dark water, and golden light. Deliver a playable browser demo. Keep the camera movement smooth and make the contrast between sunlit areas and deep shadows clear as the viewer explores. The finished scene should read unmistakably as a neglected public pool and sustain the moody, realistic lighting visible in the video.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/Dimillian/status/2131676819099361417)
+
+---
+
 ### [带起降、组装与爆炸视图的交互式3D直升机](https://wandy3d.com/zh/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963.webp" width="640" alt="带起降、组装与爆炸视图的交互式3D直升机"></a>
@@ -1421,27 +1442,6 @@ Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny vi
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/marcthecreatorr/status/2103486103831339269)
-
----
-
-### [可漫游的3D宝塔：樱花、群山与夜间模式](https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="可漫游的3D宝塔：樱花、群山与夜间模式"></a>
-
-**Claude Opus 5.5** · 场景 · 作者 [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
-
-Claude Opus 5.5仅凭一行提示词生成了可内外漫游的低多边形宝塔，夜间模式会点亮灯笼。
-
-<details>
-<summary>提示词</summary>
-
-```text
-Implement code to be able to navigate in a pagoda in 3D.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/BuildFastWithAI/status/2103483174957597035)
 
 ---
 

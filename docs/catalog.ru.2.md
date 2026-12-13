@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.1.md) · страница 2 из 9 · [Дальше →](catalog.ru.3.md)
 
+### [3D-пагода, по которой можно ходить: сакура, горы и ночной режим](https://wandy3d.com/ru/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="3D-пагода, по которой можно ходить: сакура, горы и ночной режим"></a>
+
+**Claude Opus 5.5** · Сцены · автор [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
+
+Claude Opus 5.5 по однострочному промпту собрал low-poly пагоду, где можно гулять снаружи и внутри. Ночной режим подсвечивает её фонарями.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+Implement code to be able to navigate in a pagoda in 3D.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/BuildFastWithAI/status/2103483174957597035)
+
+---
+
 ### [Пушистая морская свинка в Blender по одной короткой просьбе](https://wandy3d.com/ru/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544.webp" width="640" alt="Пушистая морская свинка в Blender по одной короткой просьбе"></a>
@@ -1746,27 +1767,6 @@ Build an interactive 3D diorama of a tropical dinosaur island as one self-contai
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/vib3coded/status/2101570806702559235)
-
----
-
-### [Модель робота-такси с лидаром на крыше в Three.js, вращение](https://wandy3d.com/ru/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Модель робота-такси с лидаром на крыше в Three.js, вращение"></a>
-
-**GPT-6 Astra** · Ассеты · автор [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
-
-GPT-6 Astra, которую автор сравнил с Fable 5.1, собрала на Three.js белый беспилотный внедорожник с лидаром, но сходство неполное.
-
-<details>
-<summary>Промпт</summary>
-
-```text
-3d model of Waymo Jaguar i-Pace using three js
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/HarshithLucky3/status/2101325346427842909)
 
 ---
 

@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.1.md) · page 2 of 9 · [Next →](catalog.en.3.md)
 
+### [Walkable 3D pagoda with cherry trees, mountains and a night mode](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="Walkable 3D pagoda with cherry trees, mountains and a night mode"></a>
+
+**Claude Opus 5.5** · Scenes · by [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
+
+Claude Opus 5.5 produced a low-poly pagoda you can walk through, inside and out, from a one-line prompt. A night mode lights it with lanterns.
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Implement code to be able to navigate in a pagoda in 3D.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/BuildFastWithAI/status/2103483174957597035)
+
+---
+
 ### [Fluffy guinea pig modeled in Blender from a single short request](https://wandy3d.com/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544.webp" width="640" alt="Fluffy guinea pig modeled in Blender from a single short request"></a>
@@ -1746,27 +1767,6 @@ Build an interactive 3D diorama of a tropical dinosaur island as one self-contai
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/vib3coded/status/2101570806702559235)
-
----
-
-### [Robotaxi SUV model with roof lidar in Three.js, rotating showcase](https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Robotaxi SUV model with roof lidar in Three.js, rotating showcase"></a>
-
-**GPT-6 Astra** · Assets · by [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
-
-GPT-6 Astra, tested against Fable 5.1, built a white self-driving SUV with roof lidar in Three.js; the author found the likeness imperfect.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-3d model of Waymo Jaguar i-Pace using three js
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/HarshithLucky3/status/2101325346427842909)
 
 ---
 

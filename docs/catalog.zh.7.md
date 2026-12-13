@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.6.md) · 第 7 页，共 9 页 · [下一页 →](catalog.zh.8.md)
 
+### [用 Blender 根据一张照片重建的海滩别墅,含家具与小物件,60 帧运行](https://wandy3d.com/zh/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775.webp" width="640" alt="用 Blender 根据一张照片重建的海滩别墅,含家具与小物件,60 帧运行"></a>
+
+**GPT-6 Astra** · 场景 · 作者 [Tom Krcha](https://x.com/tomkrcha) · 2026-09-03
+
+GPT-6 Astra 根据一张房屋图片在 Blender 中重建热带别墅,几何体可编辑,含室内、玩具和实时漫游。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a full 3D reconstruction of a house from a single reference image, working in Blender. Recreate a modern two-storey beach villa on a forested tropical hillside with an infinity pool, sun loungers, a deck and large sliding glass walls facing the sea. Model the interior in detail: a living area with wood-framed sofas, a coffee table, a kitchen island, a bedroom with an ocean view, plus smaller objects such as toys, appliances, cushions and drinks. Use warm timber, cream stone and soft white fabrics, bright daylight and a turquoise sea with a sandy shore. Keep the geometry clean and editable so a person can adjust objects by hand. Export it so it runs at a smooth sixty frames per second as a locally rendered real-time walkthrough. Capture a camera path from a distant coastal aerial, down to the pool deck, through the living room to the bedroom, and back out. Done means furniture and small props match the reference image.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/tomkrcha/status/2095598645190291775)
+
+---
+
 ### [支持驾驶运输机的10对10科幻第一人称射击游戏](https://wandy3d.com/zh/prompts/10v10-sci-fi-first-person-shooter-with-flyable-dropships-2095598026916049024?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/10v10-sci-fi-first-person-shooter-with-flyable-dropships-2095598026916049024?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/10v10-sci-fi-first-person-shooter-with-flyable-dropships-2095598026916049024.webp" width="640" alt="支持驾驶运输机的10对10科幻第一人称射击游戏"></a>
@@ -1038,27 +1059,6 @@ Build an interactive 3D ocean sandbox that runs in the browser. Show a first-per
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/TimJayas/status/2094900247000654222)
-
----
-
-### [带风车和瀑布的秋日漂浮体素岛](https://wandy3d.com/zh/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="带风车和瀑布的秋日漂浮体素岛"></a>
-
-**Claude Fable 5.1** · 场景 · 作者 [Loktar 🇺🇸](https://x.com/loktar00) · 2026-09-01
-
-Claude Fable 5.1 做出带转动风车的秋日漂浮体素岛场景，作者认为效果不错，但 token 成本偏高。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build an autumn floating voxel island scene that runs in the browser. Show a large central island of blocky earth with a dark rocky underside, covered in red, orange and golden trees, bushes and a wooden windmill whose sails turn slowly. Let a narrow waterfall spill from the edge into the air. Surround it with several smaller floating islands, each with a tree or small structure, and drifting purple voxel clouds against a soft pink and cream sky. Add falling leaves and tiny floating particles around the island. Use a camera that orbits slowly around the scene, with warm soft lighting and gentle shadows. Keep every object built from cubes with a consistent voxel size. Deliver one self-contained HTML file using Three.js with a small caption in the corner naming the scene. Done means the scene loops smoothly, the windmill rotates and the islands look balanced from every angle.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/loktar00/status/2094899802588713418)
 
 ---
 

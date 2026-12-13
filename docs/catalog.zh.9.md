@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.8.md) · 第 9 页，共 9 页
 
+### [用 Three.js 制作带记分牌与彩带的体素足球进球动画](https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="用 Three.js 制作带记分牌与彩带的体素足球进球动画"></a>
+
+**Qwen3.8-Max-Preview** · 动画 · 作者 [Thành](https://x.com/Zmthanh) · 2026-07-20
+
+对比实验:被评为胜者的 Qwen3.8-Max-Preview 与 Fable 5 用同一提示词各生成一段带 GOAL 字样的体素足球进球场景。
+
+<details>
+<summary>提示词</summary>
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/Zmthanh/status/2079198084689723560)
+
+---
+
 ### [可在机舱内行走的 Three.js 客机查看器](https://wandy3d.com/zh/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132.webp" width="640" alt="可在机舱内行走的 Three.js 客机查看器"></a>

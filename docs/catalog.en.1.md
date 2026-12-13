@@ -6,6 +6,27 @@
 
 page 1 of 9 · [Next →](catalog.en.2.md)
 
+### [Abandoned indoor pool with cinematic global illumination](https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417.webp" width="640" alt="Abandoned indoor pool with cinematic global illumination"></a>
+
+**GPT-6.3 Astra** · Scenes · by [Thomas Ricouard](https://x.com/Dimillian) · 2026-12-12
+
+GPT-6.3 Astra built Afterlight, a browser-based walkthrough of a ruined pool where warm sunbeams cut through the shadowy, graffiti-marked interior.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a browser-based 3D environment that recreates an abandoned indoor swimming pool. Use a first-person camera moving through the empty, decaying space, with tall arched windows, worn walls, graffiti, scattered debris, and a shallow reflective pool. Focus on cinematic global illumination: strong warm sunlight should stream through the windows and form bright beams and reflections against a cool, shadowy interior. Use a subdued palette of weathered stone, faded green and blue paint, dark water, and golden light. Deliver a playable browser demo. Keep the camera movement smooth and make the contrast between sunlit areas and deep shadows clear as the viewer explores. The finished scene should read unmistakably as a neglected public pool and sustain the moody, realistic lighting visible in the video.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Dimillian/status/2131676819099361417)
+
+---
+
 ### [Interactive 3D helicopter with takeoff, assembly and exploded views](https://wandy3d.com/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963.webp" width="640" alt="Interactive 3D helicopter with takeoff, assembly and exploded views"></a>
@@ -1421,27 +1442,6 @@ Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny vi
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/marcthecreatorr/status/2103486103831339269)
-
----
-
-### [Walkable 3D pagoda with cherry trees, mountains and a night mode](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="Walkable 3D pagoda with cherry trees, mountains and a night mode"></a>
-
-**Claude Opus 5.5** · Scenes · by [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
-
-Claude Opus 5.5 produced a low-poly pagoda you can walk through, inside and out, from a one-line prompt. A night mode lights it with lanterns.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Implement code to be able to navigate in a pagoda in 3D.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/BuildFastWithAI/status/2103483174957597035)
 
 ---
 

@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.2.md) · page 3 of 9 · [Next →](catalog.en.4.md)
 
+### [Robotaxi SUV model with roof lidar in Three.js, rotating showcase](https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Robotaxi SUV model with roof lidar in Three.js, rotating showcase"></a>
+
+**GPT-6 Astra** · Assets · by [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
+
+GPT-6 Astra, tested against Fable 5.1, built a white self-driving SUV with roof lidar in Three.js; the author found the likeness imperfect.
+
+<details>
+<summary>Prompt</summary>
+
+```text
+3d model of Waymo Jaguar i-Pace using three js
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/HarshithLucky3/status/2101325346427842909)
+
+---
+
 ### [Kung-fu cat in a headband parrying hands, Blender motion reference to video](https://wandy3d.com/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606.webp" width="640" alt="Kung-fu cat in a headband parrying hands, Blender motion reference to video"></a>
@@ -1122,27 +1143,6 @@ Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small i
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/givros/status/2097343467026289039)
-
----
-
-### [Temple of Heaven prayer hall 3D model with exploded view in Three.js](https://wandy3d.com/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="Temple of Heaven prayer hall 3D model with exploded view in Three.js"></a>
-
-**GPT-6 Astra** · Interactive · by [govin.eth \| G哥](https://x.com/goan999999) · 2026-09-08
-
-GPT-6 Astra modelled the Hall of Prayer for Good Harvests in Three.js and wrapped it in a showcase page with an exploded-layers animation.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build a single-page web showcase for a 3D model of a traditional Chinese circular temple hall, the Hall of Prayer for Good Harvests, using Three.js. Model a three-tier white marble base, a ring of red pillars and a triple-eave conical roof in deep blue tiles with gold trim and a gilded finial. Place it on a pale misty background with soft stylized rounded trees around it. Add elegant overlay typography with the Chinese hall name as a large title, a short subtitle and a small bottom toolbar of buttons. Let the model rotate slowly, and include an exploded view button that lifts the roof layers and pillars apart, then reassembles them smoothly. Keep the look calm, light and editorial. Deliver everything as one self-contained HTML file. Done when the model reads clearly as the temple, the exploded animation plays both ways and the page looks polished at desktop size.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/goan999999/status/2097323734504017936)
 
 ---
 

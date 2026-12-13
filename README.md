@@ -4,7 +4,7 @@
 
 Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation, each with its result. Curated by [Wandy3D](https://wandy3d.com/prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts).
 
-401 prompts · 20 models · 6 categories · updated 2026-12-12
+402 prompts · 21 models · 6 categories · updated 2026-12-13
 
 **English** · [Русский](README.ru.md) · [日本語](docs/catalog.ja.1.md) · [中文](docs/catalog.zh.1.md) · Full catalog: [Catalog 1/9](docs/catalog.en.1.md)
 
@@ -21,7 +21,7 @@ Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation
 | Category | Prompts |
 |---|---:|
 | [Games](https://wandy3d.com/prompts/categories/games?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 90 |
-| [Scenes](https://wandy3d.com/prompts/categories/scenes?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 100 |
+| [Scenes](https://wandy3d.com/prompts/categories/scenes?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 101 |
 | [Assets](https://wandy3d.com/prompts/categories/assets?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 42 |
 | [Interactive](https://wandy3d.com/prompts/categories/interactive?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 107 |
 | [Animation](https://wandy3d.com/prompts/categories/animation?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 61 |
@@ -47,6 +47,7 @@ Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation
 | [GPT 5.6 Sol](https://wandy3d.com/prompts/models/gpt-5-6-sol?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
 | [GPT-5.6 Terra](https://wandy3d.com/prompts/models/gpt-5-6-terra?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
 | [GPT-6.1 Sol](https://wandy3d.com/prompts/models/gpt-6-1-sol?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
+| [GPT-6.3 Astra](https://wandy3d.com/prompts/models/gpt-6-3-astra?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
 | [GPT-6 Luna](https://wandy3d.com/prompts/models/gpt-6-luna?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
 | [GPT-6 Pro](https://wandy3d.com/prompts/models/gpt-6-pro?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
 | [Grok 4.7](https://wandy3d.com/prompts/models/grok-4-7?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 1 |
@@ -59,6 +60,27 @@ Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation
 - [One photo to a 3D model: an AI orb UI motion loop](https://wandy3d.com/prompts/wandy-orb-photo-to-3d-ui-motion?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 ## Latest prompts
+
+### [Abandoned indoor pool with cinematic global illumination](https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="assets/previews/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417.webp" width="640" alt="Abandoned indoor pool with cinematic global illumination"></a>
+
+**GPT-6.3 Astra** · Scenes · by [Thomas Ricouard](https://x.com/Dimillian) · 2026-12-12
+
+GPT-6.3 Astra built Afterlight, a browser-based walkthrough of a ruined pool where warm sunbeams cut through the shadowy, graffiti-marked interior.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a browser-based 3D environment that recreates an abandoned indoor swimming pool. Use a first-person camera moving through the empty, decaying space, with tall arched windows, worn walls, graffiti, scattered debris, and a shallow reflective pool. Focus on cinematic global illumination: strong warm sunlight should stream through the windows and form bright beams and reflections against a cool, shadowy interior. Use a subdued palette of weathered stone, faded green and blue paint, dark water, and golden light. Deliver a playable browser demo. Keep the camera movement smooth and make the contrast between sunlit areas and deep shadows clear as the viewer explores. The finished scene should read unmistakably as a neglected public pool and sustain the moody, realistic lighting visible in the video.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Dimillian/status/2131676819099361417)
+
+---
 
 ### [Interactive 3D helicopter with takeoff, assembly and exploded views](https://wandy3d.com/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
@@ -1475,27 +1497,6 @@ Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny vi
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/marcthecreatorr/status/2103486103831339269)
-
----
-
-### [Walkable 3D pagoda with cherry trees, mountains and a night mode](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="Walkable 3D pagoda with cherry trees, mountains and a night mode"></a>
-
-**Claude Opus 5.5** · Scenes · by [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
-
-Claude Opus 5.5 produced a low-poly pagoda you can walk through, inside and out, from a one-line prompt. A night mode lights it with lanterns.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Implement code to be able to navigate in a pagoda in 3D.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/BuildFastWithAI/status/2103483174957597035)
 
 ---
 

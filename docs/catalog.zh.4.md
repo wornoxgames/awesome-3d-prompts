@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.3.md) · 第 4 页，共 9 页 · [下一页 →](catalog.zh.5.md)
 
+### [Three.js 天坛祈年殿 3D 模型与分层拆解展示页](https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="Three.js 天坛祈年殿 3D 模型与分层拆解展示页"></a>
+
+**GPT-6 Astra** · 互动 · 作者 [govin.eth \| G哥](https://x.com/goan999999) · 2026-09-08
+
+GPT-6 Astra 用 Three.js 建模祈年殿，并做成带屋顶分层拆解动画的展示网页。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a single-page web showcase for a 3D model of a traditional Chinese circular temple hall, the Hall of Prayer for Good Harvests, using Three.js. Model a three-tier white marble base, a ring of red pillars and a triple-eave conical roof in deep blue tiles with gold trim and a gilded finial. Place it on a pale misty background with soft stylized rounded trees around it. Add elegant overlay typography with the Chinese hall name as a large title, a short subtitle and a small bottom toolbar of buttons. Let the model rotate slowly, and include an exploded view button that lifts the roof layers and pillars apart, then reassembles them smoothly. Keep the look calm, light and editorial. Deliver everything as one self-contained HTML file. Done when the model reads clearly as the temple, the exploded animation plays both ways and the page looks polished at desktop size.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/goan999999/status/2097323734504017936)
+
+---
+
 ### [用 Three.js 制作的低多边形北欧山村全景](https://wandy3d.com/zh/prompts/low-poly-nordic-mountain-village-diorama-in-three-js-2097167383576383502?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/low-poly-nordic-mountain-village-diorama-in-three-js-2097167383576383502?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-nordic-mountain-village-diorama-in-three-js-2097167383576383502.webp" width="640" alt="用 Three.js 制作的低多边形北欧山村全景"></a>
@@ -1238,27 +1259,6 @@ Build a small third-person game in Three.js, delivered as a single web project w
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/zeuuss_01/status/2096337879173591171)
-
----
-
-### [用 Python 驱动 Blender 渲染：熔岩岩台上的电影感巨龙](https://wandy3d.com/zh/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434.webp" width="640" alt="用 Python 驱动 Blender 渲染：熔岩岩台上的电影感巨龙"></a>
-
-**GPT-6 Astra** · 动画 · 作者 [Sarang Borude](https://x.com/doomdave) · 2026-09-05
-
-GPT-6 Astra 通过脚本控制无界面 Blender，制作带角巨龙，并渲染10秒短片，包含特写、侧面和正面等多种镜头。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a ten-second cinematic render of a dragon using Blender in headless mode, driven entirely by Python scripts, and work from a reference image of the creature. Model a dark, scaled dragon with horns, a long tail and large membrane wings, standing on a rocky ledge cracked with glowing orange lava veins. Set it in a misty, dim mountain landscape with moody lighting and warm glow from the cracks. Animate the camera through several different moves: a wide establishing shot, a close-up of the head with its eye and teeth, a side view of the full body, a rear three-quarter view and a final front-facing shot with wings spread. Render to a video file. Expect several iterations: check frames, fix proportions, materials and camera paths, and re-render. Done means a smooth ten-second clip with varied camera angles where the dragon matches the reference and the lava lighting reads clearly.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/doomdave/status/2096335588727349434)
 
 ---
 

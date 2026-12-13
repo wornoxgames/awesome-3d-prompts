@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.1.md) · 9 ページ中 2 ページ目 · [次へ →](catalog.ja.3.md)
 
+### [歩き回れる3D五重塔：桜と山、夜モード付き](https://wandy3d.com/ja/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="歩き回れる3D五重塔：桜と山、夜モード付き"></a>
+
+**Claude Opus 5.5** · シーン · 作者 [Build Fast with AI](https://x.com/BuildFastWithAI) · 2026-09-25
+
+Claude Opus 5.5が一行のプロンプトから、内外を歩けるローポリの塔を生成。夜モードでは提灯が灯ります。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Implement code to be able to navigate in a pagoda in 3D.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/BuildFastWithAI/status/2103483174957597035)
+
+---
+
 ### [一言の依頼でBlenderに作らせたふわふわモルモット](https://wandy3d.com/ja/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/fluffy-guinea-pig-modeled-in-blender-from-a-single-short-2103482826519986544.webp" width="640" alt="一言の依頼でBlenderに作らせたふわふわモルモット"></a>
@@ -1746,27 +1767,6 @@ Build an interactive 3D diorama of a tropical dinosaur island as one self-contai
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/vib3coded/status/2101570806702559235)
-
----
-
-### [Three.jsで作る屋根ライダー付き自動運転SUVモデルの回転表示](https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Three.jsで作る屋根ライダー付き自動運転SUVモデルの回転表示"></a>
-
-**GPT-6 Astra** · アセット · 作者 [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
-
-Fable 5.1と比較されたGPT-6 Astraが、屋根にライダーを載せた白い自動運転SUVをThree.jsで生成。ただし再現度は不十分とのことです。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-3d model of Waymo Jaguar i-Pace using three js
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/HarshithLucky3/status/2101325346427842909)
 
 ---
 

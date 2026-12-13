@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.2.md) · 第 3 页，共 9 页 · [下一页 →](catalog.zh.4.md)
 
+### [Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示](https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示"></a>
+
+**GPT-6 Astra** · 资产 · 作者 [Harshith](https://x.com/HarshithLucky3) · 2026-09-19
+
+GPT-6 Astra（与 Fable 5.1 对比测试）用 Three.js 做出带车顶激光雷达的白色自动驾驶 SUV，作者认为还原度不足。
+
+<details>
+<summary>提示词</summary>
+
+```text
+3d model of Waymo Jaguar i-Pace using three js
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/HarshithLucky3/status/2101325346427842909)
+
+---
+
 ### [戴头带的功夫猫格挡人手：Blender 动作参考生成视频](https://wandy3d.com/zh/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/kung-fu-cat-in-a-headband-parrying-hands-blender-motion-2101310387081908606.webp" width="640" alt="戴头带的功夫猫格挡人手：Blender 动作参考生成视频"></a>
@@ -1122,27 +1143,6 @@ Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small i
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/givros/status/2097343467026289039)
-
----
-
-### [Three.js 天坛祈年殿 3D 模型与分层拆解展示页](https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="Three.js 天坛祈年殿 3D 模型与分层拆解展示页"></a>
-
-**GPT-6 Astra** · 互动 · 作者 [govin.eth \| G哥](https://x.com/goan999999) · 2026-09-08
-
-GPT-6 Astra 用 Three.js 建模祈年殿，并做成带屋顶分层拆解动画的展示网页。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a single-page web showcase for a 3D model of a traditional Chinese circular temple hall, the Hall of Prayer for Good Harvests, using Three.js. Model a three-tier white marble base, a ring of red pillars and a triple-eave conical roof in deep blue tiles with gold trim and a gilded finial. Place it on a pale misty background with soft stylized rounded trees around it. Add elegant overlay typography with the Chinese hall name as a large title, a short subtitle and a small bottom toolbar of buttons. Let the model rotate slowly, and include an exploded view button that lifts the roof layers and pillars apart, then reassembles them smoothly. Keep the look calm, light and editorial. Deliver everything as one self-contained HTML file. Done when the model reads clearly as the temple, the exploded animation plays both ways and the page looks polished at desktop size.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/goan999999/status/2097323734504017936)
 
 ---
 

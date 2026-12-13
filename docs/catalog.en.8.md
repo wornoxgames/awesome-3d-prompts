@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.7.md) · page 8 of 9 · [Next →](catalog.en.9.md)
 
+### [Autumn floating voxel island with a windmill and waterfall](https://wandy3d.com/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="Autumn floating voxel island with a windmill and waterfall"></a>
+
+**Claude Fable 5.1** · Scenes · by [Loktar 🇺🇸](https://x.com/loktar00) · 2026-09-01
+
+Claude Fable 5.1 produced a voxel diorama of a floating autumn island with a spinning windmill; the author found it fine but pricey in tokens.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build an autumn floating voxel island scene that runs in the browser. Show a large central island of blocky earth with a dark rocky underside, covered in red, orange and golden trees, bushes and a wooden windmill whose sails turn slowly. Let a narrow waterfall spill from the edge into the air. Surround it with several smaller floating islands, each with a tree or small structure, and drifting purple voxel clouds against a soft pink and cream sky. Add falling leaves and tiny floating particles around the island. Use a camera that orbits slowly around the scene, with warm soft lighting and gentle shadows. Keep every object built from cubes with a consistent voxel size. Deliver one self-contained HTML file using Three.js with a small caption in the corner naming the scene. Done means the scene loops smoothly, the windmill rotates and the islands look balanced from every angle.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/loktar00/status/2094899802588713418)
+
+---
+
 ### [Destructible medieval voxel kingdom with NPCs and a dragon](https://wandy3d.com/prompts/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403.webp" width="640" alt="Destructible medieval voxel kingdom with NPCs and a dragon"></a>
@@ -1044,27 +1065,6 @@ armá Nueva York
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/MartinPulitano/status/2079387760478073087)
-
----
-
-### [Voxel soccer goal animation with a scoreboard and confetti in Three.js](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Voxel soccer goal animation with a scoreboard and confetti in Three.js"></a>
-
-**Qwen3.8-Max-Preview** · Animation · by [Thành](https://x.com/Zmthanh) · 2026-07-20
-
-A comparison: Qwen3.8-Max-Preview, named the winner, and Fable 5 each turned one prompt into a voxel soccer goal scene with a GOAL banner.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Zmthanh/status/2079198084689723560)
 
 ---
 

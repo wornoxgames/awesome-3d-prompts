@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.8.md) · 9 ページ中 9 ページ目
 
+### [Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール"></a>
+
+**Qwen3.8-Max-Preview** · アニメーション · 作者 [Thành](https://x.com/Zmthanh) · 2026-07-20
+
+比較企画:勝者とされたQwen3.8-Max-PreviewとFable 5が、同じプロンプトからGOAL表示付きのボクセルサッカー場面を生成しました。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/Zmthanh/status/2079198084689723560)
+
+---
+
 ### [機内を歩ける旅客機ビューア(Three.js)](https://wandy3d.com/ja/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-airliner-viewer-with-a-walkable-passenger-cabin-2078806166122197132.webp" width="640" alt="機内を歩ける旅客機ビューア(Three.js)"></a>

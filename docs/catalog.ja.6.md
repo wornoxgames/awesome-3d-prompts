@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.5.md) · 9 ページ中 6 ページ目 · [次へ →](catalog.ja.7.md)
 
+### [一人称で歩いて探索できる3Dタージ・マハル](https://wandy3d.com/ja/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798.webp" width="640" alt="一人称で歩いて探索できる3Dタージ・マハル"></a>
+
+**GPT-6 Astra** · シーン · 作者 [vikas sabbi](https://x.com/vikassabbi) · 2026-09-05
+
+GPT-6 Astra、Claude Fable 5.1、Muse Spark 1.3の比較で、各モデルがタージ・マハルを歩ける3Dシーンとして再現。ここではAstra版を紹介。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build an explorable 3D recreation of the Taj Mahal that runs in the browser. Use Three.js and deliver a self-contained project that opens with one command. Show the white marble mausoleum with its central dome, four minarets, arched portals and inlaid facade detail, set on a raised platform with wide steps. Add a long reflecting pool down the middle, a flanking garden with tall dark cypress trees and red sandstone paths, and red gatehouse walls in the distance. Use a bright clear sky and soft daylight. Provide first-person walking controls with mouse look and WASD, simple collision so the visitor cannot leave the grounds, and the ability to walk up the steps and into the entrance arch. Keep proportions faithful to the real monument. It is done when a visitor can walk from the gate along the pool, climb to the platform and inspect the facade up close without glitches.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/vikassabbi/status/2096035962824335798)
+
+---
+
 ### [Blenderキャラと講演マップ地球儀を備えた3Dポートフォリオ](https://wandy3d.com/ja/prompts/interactive-3d-portfolio-with-a-blender-character-and-talk-2096023793772998704?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/interactive-3d-portfolio-with-a-blender-character-and-talk-2096023793772998704?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-portfolio-with-a-blender-character-and-talk-2096023793772998704.webp" width="640" alt="Blenderキャラと講演マップ地球儀を備えた3Dポートフォリオ"></a>
@@ -1033,27 +1054,6 @@ Build a one-file browser 3D game set inside a glass aquarium tank. The player pi
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/theo/status/2095599934766764338)
-
----
-
-### [1枚の写真からBlenderで再現したビーチヴィラ、家具や小物まで60fpsで](https://wandy3d.com/ja/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775.webp" width="640" alt="1枚の写真からBlenderで再現したビーチヴィラ、家具や小物まで60fpsで"></a>
-
-**GPT-6 Astra** · シーン · 作者 [Tom Krcha](https://x.com/tomkrcha) · 2026-09-03
-
-GPT-6 Astraが家の画像1枚から熱帯のヴィラをBlenderで再構築。編集可能なジオメトリ、室内、おもちゃ、リアルタイム散策まで備えます。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build a full 3D reconstruction of a house from a single reference image, working in Blender. Recreate a modern two-storey beach villa on a forested tropical hillside with an infinity pool, sun loungers, a deck and large sliding glass walls facing the sea. Model the interior in detail: a living area with wood-framed sofas, a coffee table, a kitchen island, a bedroom with an ocean view, plus smaller objects such as toys, appliances, cushions and drinks. Use warm timber, cream stone and soft white fabrics, bright daylight and a turquoise sea with a sandy shore. Keep the geometry clean and editable so a person can adjust objects by hand. Export it so it runs at a smooth sixty frames per second as a locally rendered real-time walkthrough. Capture a camera path from a distant coastal aerial, down to the pool deck, through the living room to the bedroom, and back out. Done means furniture and small props match the reference image.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/tomkrcha/status/2095598645190291775)
 
 ---
 

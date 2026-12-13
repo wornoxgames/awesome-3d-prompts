@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.7.md) · 9 ページ中 8 ページ目 · [次へ →](catalog.ja.9.md)
 
+### [風車と滝のある秋の浮遊ボクセル島](https://wandy3d.com/ja/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="風車と滝のある秋の浮遊ボクセル島"></a>
+
+**Claude Fable 5.1** · シーン · 作者 [Loktar 🇺🇸](https://x.com/loktar00) · 2026-09-01
+
+Claude Fable 5.1が、回る風車のある秋の浮遊島をボクセルで制作。作者は出来は良いがトークン費用は高めと評価しています。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build an autumn floating voxel island scene that runs in the browser. Show a large central island of blocky earth with a dark rocky underside, covered in red, orange and golden trees, bushes and a wooden windmill whose sails turn slowly. Let a narrow waterfall spill from the edge into the air. Surround it with several smaller floating islands, each with a tree or small structure, and drifting purple voxel clouds against a soft pink and cream sky. Add falling leaves and tiny floating particles around the island. Use a camera that orbits slowly around the scene, with warm soft lighting and gentle shadows. Keep every object built from cubes with a consistent voxel size. Deliver one self-contained HTML file using Three.js with a small caption in the corner naming the scene. Done means the scene loops smoothly, the windmill rotates and the islands look balanced from every angle.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/loktar00/status/2094899802588713418)
+
+---
+
 ### [NPCとドラゴンのいる破壊可能なボクセル中世王国](https://wandy3d.com/ja/prompts/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/destructible-medieval-voxel-kingdom-with-npcs-and-a-dragon-2094899477626720403.webp" width="640" alt="NPCとドラゴンのいる破壊可能なボクセル中世王国"></a>
@@ -1044,27 +1065,6 @@ armá Nueva York
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/MartinPulitano/status/2079387760478073087)
-
----
-
-### [Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール"></a>
-
-**Qwen3.8-Max-Preview** · アニメーション · 作者 [Thành](https://x.com/Zmthanh) · 2026-07-20
-
-比較企画:勝者とされたQwen3.8-Max-PreviewとFable 5が、同じプロンプトからGOAL表示付きのボクセルサッカー場面を生成しました。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/Zmthanh/status/2079198084689723560)
 
 ---
 
