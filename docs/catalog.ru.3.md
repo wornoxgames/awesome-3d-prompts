@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.2.md) · страница 3 из 9 · [Дальше →](catalog.ru.4.md)
 
+### [Диорама острова динозавров с разрезом лагуны в одном HTML-файле](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="Диорама острова динозавров с разрезом лагуны в одном HTML-файле"></a>
+
+**GPT-6 Astra** · Интерактив · автор [Vib3Coded](https://x.com/vib3coded) · 2026-09-20
+
+GPT-6 Astra собрала на Three.js остров Verdant: динозавры бродят, можно менять прилив, ветер и время суток, вылупить детёныша и нырнуть в лагуну.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build an interactive 3D diorama of a tropical dinosaur island as one self-contained HTML file using Three.js and WebGL. Show the island as a floating slice of land with a cutaway lagoon at its base, in soft stylised low-poly style with lush greens, teal water and warm lamp light. Populate it with roaming dinosaurs, a waterfall, palm-like trees, a small wooden hut and a marine reptile swimming in the lagoon. Add a compact control panel with sliders for tide, wind and time of day, a rain toggle, and buttons to feed the herd and hatch a baby dinosaur. Let the user orbit the island and drop the camera underwater to watch the lagoon. Include gentle looping ambient music with a mute option. Animate creatures, water, foliage and weather smoothly. Done means everything runs offline in the browser with no external assets and the sky and lighting shift convincingly between day and night.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/vib3coded/status/2101570806702559235)
+
+---
+
 ### [Модель робота-такси с лидаром на крыше в Three.js, вращение](https://wandy3d.com/ru/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Модель робота-такси с лидаром на крыше в Three.js, вращение"></a>
@@ -1122,27 +1143,6 @@ Render a scene in Blender that looks like a first person VHS tape recording of s
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/chrisfirst/status/2097534290112188602)
-
----
-
-### [Уютное болотистое озеро с хижиной рыбака на Three.js](https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="Уютное болотистое озеро с хижиной рыбака на Three.js"></a>
-
-**GPT-6 Astra** · Сцены · автор [Givros](https://x.com/givros) · 2026-09-08
-
-GPT-6 Astra собрал сцену озера через Blender и Three.js: хижина на сваях, лодка, домик на острове, камыши и кувшинки среди леса.
-
-<details>
-<summary>Промпт</summary>
-
-```text
-Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small island in the middle of the water, with an abandoned house hidden among the trees. Add a fishing boat beside the cabin, lily pads, reeds, jumping fish, typical wetland wildlife, a small beach, one path leading to the beach and cabin, another path returning into the forest, and a tree line around the entire scene.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/givros/status/2097343467026289039)
 
 ---
 

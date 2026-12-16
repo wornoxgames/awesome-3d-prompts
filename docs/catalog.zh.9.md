@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.8.md) · 第 9 页，共 9 页
 
+### [基于真实建筑数据,一条提示词在 Blender 中生成曼哈顿](https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="基于真实建筑数据,一条提示词在 Blender 中生成曼哈顿"></a>
+
+**GPT 5.6 Sol** · 场景 · 作者 [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
+
+GPT 5.6 Sol 通过 MCP 操控 Blender,用一句简短提示词生成按比例的曼哈顿,含中央公园与港口,并可飞行浏览。
+
+<details>
+<summary>提示词</summary>
+
+```text
+armá Nueva York
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/MartinPulitano/status/2079387760478073087)
+
+---
+
 ### [用 Three.js 制作带记分牌与彩带的体素足球进球动画](https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="用 Three.js 制作带记分牌与彩带的体素足球进球动画"></a>

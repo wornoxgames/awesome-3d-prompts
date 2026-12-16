@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.8.md) · 9 ページ中 9 ページ目
 
+### [実データを基にBlenderで一発生成したマンハッタンの3Dモデル](https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="実データを基にBlenderで一発生成したマンハッタンの3Dモデル"></a>
+
+**GPT 5.6 Sol** · シーン · 作者 [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
+
+GPT 5.6 SolがMCP経由でBlenderを操作し、短いプロンプトから実寸のマンハッタンを生成。セントラルパークや港も飛行して確認できます。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+armá Nueva York
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/MartinPulitano/status/2079387760478073087)
+
+---
+
 ### [Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Three.jsで作るスコアボードと紙吹雪付きボクセルサッカーのゴール"></a>

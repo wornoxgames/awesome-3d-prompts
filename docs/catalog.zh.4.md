@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.3.md) · 第 4 页，共 9 页 · [下一页 →](catalog.zh.5.md)
 
+### [用 Three.js 打造的沼泽湖畔渔夫小屋 3D 场景](https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="用 Three.js 打造的沼泽湖畔渔夫小屋 3D 场景"></a>
+
+**GPT-6 Astra** · 场景 · 作者 [Givros](https://x.com/givros) · 2026-09-08
+
+GPT-6 Astra 通过 Blender 与 Three.js 生成湖景：高脚木屋、小船、岛上废屋、芦苇和睡莲，四周环绕树林。
+
+<details>
+<summary>提示词</summary>
+
+```text
+Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small island in the middle of the water, with an abandoned house hidden among the trees. Add a fishing boat beside the cabin, lily pads, reeds, jumping fish, typical wetland wildlife, a small beach, one path leading to the beach and cabin, another path returning into the forest, and a tree line around the entire scene.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/givros/status/2097343467026289039)
+
+---
+
 ### [Three.js 天坛祈年殿 3D 模型与分层拆解展示页](https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="Three.js 天坛祈年殿 3D 模型与分层拆解展示页"></a>
@@ -1238,27 +1259,6 @@ Build an interactive solar system explorer that runs in the browser with Three.j
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/dzhohola/status/2096339041679442428)
-
----
-
-### [Three.js 低多边形海岛螃蟹游戏：收集水晶碎片](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Three.js 低多边形海岛螃蟹游戏：收集水晶碎片"></a>
-
-**GPT-6 Astra** · 游戏 · 作者 [ZEUS⚡️](https://x.com/zeuuss_01) · 2026-09-05
-
-GPT-6 Astra 生成了 Three.js 游戏：红色螃蟹在棕榈岛上奔跑，收集七块水晶碎片，所有模型均由代码生成。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a small third-person game in Three.js, delivered as a single web project with a readme. The player is a cheerful red cartoon crab on a bright low-poly tropical island: yellow sand, turquoise water, chunky palm trees, rocks, shrubs, barrels and a wooden pier. All models must be generated in code from simple shapes, with no imported assets. A chase camera follows the crab as it scurries around. The goal shown on screen is to gather seven crystal shards scattered over the island, with a small counter in the corner. Collectibles should react to the crab by lifting off the ground and flying into it as it passes. Keep the palette saturated and playful, with soft shadows under objects. Avoid repeating the same layout or props in obvious copies. Done means the crab moves smoothly, the camera follows without clipping badly through trees, and all seven shards can be collected.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/zeuuss_01/status/2096337879173591171)
 
 ---
 

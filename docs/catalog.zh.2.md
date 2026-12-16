@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.1.md) · 第 2 页，共 9 页 · [下一页 →](catalog.zh.3.md)
 
+### [Three.js 体素日式庭园：宝塔与樱花树](https://wandy3d.com/zh/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="Three.js 体素日式庭园：宝塔与樱花树"></a>
+
+**Space Bunny Alpha** · 场景 · 作者 [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
+
+模型对比：Space Bunny Alpha 与 GPT-6 Astra 使用同一提示词生成体素庭园，先展示的 Space Bunny 在细节上更用心。
+
+<details>
+<summary>提示词</summary>
+
+```text
+Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/marcthecreatorr/status/2103486103831339269)
+
+---
+
 ### [可漫游的3D宝塔：樱花、群山与夜间模式](https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="可漫游的3D宝塔：樱花、群山与夜间模式"></a>
@@ -1746,27 +1767,6 @@ create a 3d model of wall-e in three.js.
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/marcthecreatorr/status/2101687900723106104)
-
----
-
-### [单个 HTML 文件实现的恐龙岛立体模型，含剖面泻湖](https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="单个 HTML 文件实现的恐龙岛立体模型，含剖面泻湖"></a>
-
-**GPT-6 Astra** · 互动 · 作者 [Vib3Coded](https://x.com/vib3coded) · 2026-09-20
-
-GPT-6 Astra 用 Three.js 做出 Verdant 小岛：恐龙漫步，可调潮汐、风力和昼夜，孵化幼龙，还能潜入泻湖。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build an interactive 3D diorama of a tropical dinosaur island as one self-contained HTML file using Three.js and WebGL. Show the island as a floating slice of land with a cutaway lagoon at its base, in soft stylised low-poly style with lush greens, teal water and warm lamp light. Populate it with roaming dinosaurs, a waterfall, palm-like trees, a small wooden hut and a marine reptile swimming in the lagoon. Add a compact control panel with sliders for tide, wind and time of day, a rain toggle, and buttons to feed the herd and hatch a baby dinosaur. Let the user orbit the island and drop the camera underwater to watch the lagoon. Include gentle looping ambient music with a mute option. Animate creatures, water, foliage and weather smoothly. Done means everything runs offline in the browser with no external assets and the sky and lighting shift convincingly between day and night.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/vib3coded/status/2101570806702559235)
 
 ---
 

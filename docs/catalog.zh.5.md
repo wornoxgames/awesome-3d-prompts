@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.4.md) · 第 5 页，共 9 页 · [下一页 →](catalog.zh.6.md)
 
+### [Three.js 低多边形海岛螃蟹游戏：收集水晶碎片](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Three.js 低多边形海岛螃蟹游戏：收集水晶碎片"></a>
+
+**GPT-6 Astra** · 游戏 · 作者 [ZEUS⚡️](https://x.com/zeuuss_01) · 2026-09-05
+
+GPT-6 Astra 生成了 Three.js 游戏：红色螃蟹在棕榈岛上奔跑，收集七块水晶碎片，所有模型均由代码生成。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a small third-person game in Three.js, delivered as a single web project with a readme. The player is a cheerful red cartoon crab on a bright low-poly tropical island: yellow sand, turquoise water, chunky palm trees, rocks, shrubs, barrels and a wooden pier. All models must be generated in code from simple shapes, with no imported assets. A chase camera follows the crab as it scurries around. The goal shown on screen is to gather seven crystal shards scattered over the island, with a small counter in the corner. Collectibles should react to the crab by lifting off the ground and flying into it as it passes. Keep the palette saturated and playful, with soft shadows under objects. Avoid repeating the same layout or props in obvious copies. Done means the crab moves smoothly, the camera follows without clipping badly through trees, and all seven shards can be collected.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/zeuuss_01/status/2096337879173591171)
+
+---
+
 ### [用 Python 驱动 Blender 渲染：熔岩岩台上的电影感巨龙](https://wandy3d.com/zh/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-blender-dragon-on-a-lava-cracked-rock-rendered-via-2096335588727349434.webp" width="640" alt="用 Python 驱动 Blender 渲染：熔岩岩台上的电影感巨龙"></a>
@@ -1062,27 +1083,6 @@ Build an interactive 3D isometric delivery simulation of a small snowy town, run
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/AgentWorkflowLa/status/2096042360513904742)
-
----
-
-### [单个 HTML 文件、原生 WebGL 实现的 3D 海洋进化生态系统](https://wandy3d.com/zh/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874.webp" width="640" alt="单个 HTML 文件、原生 WebGL 实现的 3D 海洋进化生态系统"></a>
-
-**GPT-6 Astra** · 互动 · 作者 [Yume\_X](https://x.com/yume_arasaki) · 2026-09-05
-
-Astra 用不依赖库的 WebGL 和 GLSL 写出模拟：发光细胞分裂、变异、结合成群体，并作为生物游动。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a single self-contained HTML file with raw WebGL and GLSL, no libraries, that simulates an evolving 3D ocean ecosystem. Start from a primordial sea with thermal vents on a dark seabed, then let translucent bioluminescent cells appear, drift, divide and mutate in visible ways. Add predation, energy economics and natural selection, and let cells bond into multicellular colonies that grow appendages and swim as organisms. Write the full pipeline yourself: vertex and fragment shaders, procedural geometry, lighting and a volumetric fluid look. Use a slowly drifting camera like a submersible, a deep teal and green palette with glowing accents, and a minimal HUD showing elapsed time, population, species and most complex organism, plus short stage captions. Give only the vision, not implementation details. Done means life emerges unaided and runs without errors.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/yume_arasaki/status/2096040448477515874)
 
 ---
 

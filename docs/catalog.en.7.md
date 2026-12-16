@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.6.md) · page 7 of 9 · [Next →](catalog.en.8.md)
 
+### [Browser 3D aquarium game: pilot a yellow submarine pod among goldfish and corals](https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="Browser 3D aquarium game: pilot a yellow submarine pod among goldfish and corals"></a>
+
+**GPT-6 Astra** · Games · by [Theo - t3.gg](https://x.com/theo) · 2026-09-03
+
+A one-shot browser game from GPT-6 Astra: a tiny submarine glides through a teal glass tank full of fish, coral and kelp, with a score HUD.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a one-file browser 3D game set inside a glass aquarium tank. The player pilots a small round yellow submarine pod along a sandy floor dotted with smooth grey rocks, pink and purple corals, orange sea fans and swaying green kelp. Shoals of stylised goldfish and small coloured fish swim around and react to the pod. Use a calm teal-blue palette with light shafts from above, a rippling water surface seen from below and soft depth fog. Add a minimal HUD with a score counter, a distance readout, health or energy bars and a level title card reading Sunlit Shoals that fades in and out. Controls: keyboard to steer and move the pod, with a smooth chase camera. Give the pod a small interaction with the fish, such as scooping or scaring them, that raises the score. Model every object from simple procedural geometry so the game runs smoothly in the browser. Done means the scene loads instantly and can be played for several minutes.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/theo/status/2095599934766764338)
+
+---
+
 ### [Beach villa rebuilt in Blender from one photo, with furniture and props, at 60 fps](https://wandy3d.com/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775.webp" width="640" alt="Beach villa rebuilt in Blender from one photo, with furniture and props, at 60 fps"></a>
@@ -1038,27 +1059,6 @@ Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/0x0SojalSec/status/2094900523900219725)
-
----
-
-### [Interactive 3D ocean storm sandbox with sliders and a glass-tank view](https://wandy3d.com/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="Interactive 3D ocean storm sandbox with sliders and a glass-tank view"></a>
-
-**Claude Fable 5.1** · Interactive · by [Tim Jayas](https://x.com/TimJayas) · 2026-09-01
-
-Same prompt, two models: Claude Fable 5.1 drew a stormy sea with rain and lightning controls and was judged ahead of Claude Opus 5 in the post.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build an interactive 3D ocean sandbox that runs in the browser. Show a first-person view from sea level looking over rolling waves under a heavy grey storm sky, with teal water, foam, falling rain and occasional lightning strikes. Add a side control panel with sliders for swell height, wind, rainfall, lightning frequency and a storm intensity, plus a button to trigger a strike and quality presets for low, medium and high. Offer a second view that shows the sea as a cutaway block inside a glass tank so the wave shape can be seen from outside. Let the user drag to look around and scroll to change the camera. Keep the interface clean and light with small labels and readouts. Deliver one self-contained HTML file using Three.js and custom water shaders. Done means changing any slider visibly alters the waves and weather in real time without dropping the frame rate.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/TimJayas/status/2094900247000654222)
 
 ---
 

@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.1.md) · 9 ページ中 2 ページ目 · [次へ →](catalog.ja.3.md)
 
+### [パゴダと桜のあるボクセル風日本庭園(Three.js)](https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="パゴダと桜のあるボクセル風日本庭園(Three.js)"></a>
+
+**Space Bunny Alpha** · シーン · 作者 [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
+
+比較作品:Space Bunny Alpha と GPT-6 Astra に同じ庭園プロンプトを与えた。先に紹介された Space Bunny が細部を丁寧に作り込んでいる。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/marcthecreatorr/status/2103486103831339269)
+
+---
+
 ### [歩き回れる3D五重塔：桜と山、夜モード付き](https://wandy3d.com/ja/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="歩き回れる3D五重塔：桜と山、夜モード付き"></a>
@@ -1746,27 +1767,6 @@ create a 3d model of wall-e in three.js.
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/marcthecreatorr/status/2101687900723106104)
-
----
-
-### [断面ラグーン付き恐竜の島ジオラマを単一HTMLで作る](https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="断面ラグーン付き恐竜の島ジオラマを単一HTMLで作る"></a>
-
-**GPT-6 Astra** · インタラクティブ · 作者 [Vib3Coded](https://x.com/vib3coded) · 2026-09-20
-
-GPT-6 AstraがThree.jsで島のジオラマ Verdantを制作。恐竜が歩き回り、潮や風、時間帯を変え、卵を孵して水中も見られます。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build an interactive 3D diorama of a tropical dinosaur island as one self-contained HTML file using Three.js and WebGL. Show the island as a floating slice of land with a cutaway lagoon at its base, in soft stylised low-poly style with lush greens, teal water and warm lamp light. Populate it with roaming dinosaurs, a waterfall, palm-like trees, a small wooden hut and a marine reptile swimming in the lagoon. Add a compact control panel with sliders for tide, wind and time of day, a rain toggle, and buttons to feed the herd and hatch a baby dinosaur. Let the user orbit the island and drop the camera underwater to watch the lagoon. Include gentle looping ambient music with a mute option. Animate creatures, water, foliage and weather smoothly. Done means everything runs offline in the browser with no external assets and the sky and lighting shift convincingly between day and night.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/vib3coded/status/2101570806702559235)
 
 ---
 

@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.6.md) · 第 7 页，共 9 页 · [下一页 →](catalog.zh.8.md)
 
+### [浏览器 3D 水族箱游戏:驾驶黄色潜水艇穿梭金鱼与珊瑚](https://wandy3d.com/zh/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="浏览器 3D 水族箱游戏:驾驶黄色潜水艇穿梭金鱼与珊瑚"></a>
+
+**GPT-6 Astra** · 游戏 · 作者 [Theo - t3.gg](https://x.com/theo) · 2026-09-03
+
+GPT-6 Astra 一次生成的浏览器游戏:小潜水艇在青绿色玻璃水箱中穿过鱼群、珊瑚和海草,带得分界面。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a one-file browser 3D game set inside a glass aquarium tank. The player pilots a small round yellow submarine pod along a sandy floor dotted with smooth grey rocks, pink and purple corals, orange sea fans and swaying green kelp. Shoals of stylised goldfish and small coloured fish swim around and react to the pod. Use a calm teal-blue palette with light shafts from above, a rippling water surface seen from below and soft depth fog. Add a minimal HUD with a score counter, a distance readout, health or energy bars and a level title card reading Sunlit Shoals that fades in and out. Controls: keyboard to steer and move the pod, with a smooth chase camera. Give the pod a small interaction with the fish, such as scooping or scaring them, that raises the score. Model every object from simple procedural geometry so the game runs smoothly in the browser. Done means the scene loads instantly and can be played for several minutes.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/theo/status/2095599934766764338)
+
+---
+
 ### [用 Blender 根据一张照片重建的海滩别墅,含家具与小物件,60 帧运行](https://wandy3d.com/zh/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/beach-villa-rebuilt-in-blender-from-one-photo-with-furniture-2095598645190291775.webp" width="640" alt="用 Blender 根据一张照片重建的海滩别墅,含家具与小物件,60 帧运行"></a>
@@ -1038,27 +1059,6 @@ Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/0x0SojalSec/status/2094900523900219725)
-
----
-
-### [带滑块和玻璃水箱视角的交互式风暴海洋 3D 沙盒](https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="带滑块和玻璃水箱视角的交互式风暴海洋 3D 沙盒"></a>
-
-**Claude Fable 5.1** · 互动 · 作者 [Tim Jayas](https://x.com/TimJayas) · 2026-09-01
-
-同一提示词下，Claude Fable 5.1 生成了可调雨量与闪电的风暴海面，帖子认为其效果优于 Claude Opus 5。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build an interactive 3D ocean sandbox that runs in the browser. Show a first-person view from sea level looking over rolling waves under a heavy grey storm sky, with teal water, foam, falling rain and occasional lightning strikes. Add a side control panel with sliders for swell height, wind, rainfall, lightning frequency and a storm intensity, plus a button to trigger a strike and quality presets for low, medium and high. Offer a second view that shows the sea as a cutaway block inside a glass tank so the wave shape can be seen from outside. Let the user drag to look around and scroll to change the camera. Keep the interface clean and light with small labels and readouts. Deliver one self-contained HTML file using Three.js and custom water shaders. Done means changing any slider visibly alters the waves and weather in real time without dropping the frame rate.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/TimJayas/status/2094900247000654222)
 
 ---
 

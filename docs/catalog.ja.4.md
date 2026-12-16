@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.3.md) · 9 ページ中 4 ページ目 · [次へ →](catalog.ja.5.md)
 
+### [漁師小屋のある湿地の湖を再現した Three.js 3Dシーン](https://wandy3d.com/ja/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="漁師小屋のある湿地の湖を再現した Three.js 3Dシーン"></a>
+
+**GPT-6 Astra** · シーン · 作者 [Givros](https://x.com/givros) · 2026-09-08
+
+GPT-6 Astra が Blender と Three.js で湖の風景を構築。高床の小屋、ボート、島の廃屋、葦やスイレンが森に囲まれて並びます。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small island in the middle of the water, with an abandoned house hidden among the trees. Add a fishing boat beside the cabin, lily pads, reeds, jumping fish, typical wetland wildlife, a small beach, one path leading to the beach and cabin, another path returning into the forest, and a tree line around the entire scene.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/givros/status/2097343467026289039)
+
+---
+
 ### [天壇・祈年殿の3Dモデルと分解表示を備えた Three.js ページ](https://wandy3d.com/ja/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="天壇・祈年殿の3Dモデルと分解表示を備えた Three.js ページ"></a>
@@ -1238,27 +1259,6 @@ Build an interactive solar system explorer that runs in the browser with Three.j
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/dzhohola/status/2096339041679442428)
-
----
-
-### [Three.jsで作るローポリ島のカニゲーム：クリスタル集め](https://wandy3d.com/ja/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Three.jsで作るローポリ島のカニゲーム：クリスタル集め"></a>
-
-**GPT-6 Astra** · ゲーム · 作者 [ZEUS⚡️](https://x.com/zeuuss_01) · 2026-09-05
-
-GPT-6 AstraがThree.jsでゲームを生成。赤いカニがヤシの島を走り回り7つのクリスタルを集めます。モデルはすべてコード生成です。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build a small third-person game in Three.js, delivered as a single web project with a readme. The player is a cheerful red cartoon crab on a bright low-poly tropical island: yellow sand, turquoise water, chunky palm trees, rocks, shrubs, barrels and a wooden pier. All models must be generated in code from simple shapes, with no imported assets. A chase camera follows the crab as it scurries around. The goal shown on screen is to gather seven crystal shards scattered over the island, with a small counter in the corner. Collectibles should react to the crab by lifting off the ground and flying into it as it passes. Keep the palette saturated and playful, with soft shadows under objects. Avoid repeating the same layout or props in obvious copies. Done means the crab moves smoothly, the camera follows without clipping badly through trees, and all seven shards can be collected.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/zeuuss_01/status/2096337879173591171)
 
 ---
 

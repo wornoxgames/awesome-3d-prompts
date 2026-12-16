@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.7.md) · 9 ページ中 8 ページ目 · [次へ →](catalog.ja.9.md)
 
+### [スライダー操作と水槽ビュー付きのインタラクティブな嵐の海3Dサンドボックス](https://wandy3d.com/ja/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="スライダー操作と水槽ビュー付きのインタラクティブな嵐の海3Dサンドボックス"></a>
+
+**Claude Fable 5.1** · インタラクティブ · 作者 [Tim Jayas](https://x.com/TimJayas) · 2026-09-01
+
+同じプロンプトで、Claude Fable 5.1は雨と雷を操作できる嵐の海を描画。投稿ではClaude Opus 5より優れると評価されています。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build an interactive 3D ocean sandbox that runs in the browser. Show a first-person view from sea level looking over rolling waves under a heavy grey storm sky, with teal water, foam, falling rain and occasional lightning strikes. Add a side control panel with sliders for swell height, wind, rainfall, lightning frequency and a storm intensity, plus a button to trigger a strike and quality presets for low, medium and high. Offer a second view that shows the sea as a cutaway block inside a glass tank so the wave shape can be seen from outside. Let the user drag to look around and scroll to change the camera. Keep the interface clean and light with small labels and readouts. Deliver one self-contained HTML file using Three.js and custom water shaders. Done means changing any slider visibly alters the waves and weather in real time without dropping the frame rate.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/TimJayas/status/2094900247000654222)
+
+---
+
 ### [風車と滝のある秋の浮遊ボクセル島](https://wandy3d.com/ja/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="風車と滝のある秋の浮遊ボクセル島"></a>
@@ -1044,27 +1065,6 @@ Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer an
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/Zmthanh/status/2079553757302710442)
-
----
-
-### [実データを基にBlenderで一発生成したマンハッタンの3Dモデル](https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="実データを基にBlenderで一発生成したマンハッタンの3Dモデル"></a>
-
-**GPT 5.6 Sol** · シーン · 作者 [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
-
-GPT 5.6 SolがMCP経由でBlenderを操作し、短いプロンプトから実寸のマンハッタンを生成。セントラルパークや港も飛行して確認できます。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-armá Nueva York
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/MartinPulitano/status/2079387760478073087)
 
 ---
 

@@ -6,6 +6,27 @@
 
 [← 前へ](catalog.ja.5.md) · 9 ページ中 6 ページ目 · [次へ →](catalog.ja.7.md)
 
+### [素のWebGLだけで作った、進化する3D海洋生態系（HTML1ファイル）](https://wandy3d.com/ja/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874.webp" width="640" alt="素のWebGLだけで作った、進化する3D海洋生態系（HTML1ファイル）"></a>
+
+**GPT-6 Astra** · インタラクティブ · 作者 [Yume\_X](https://x.com/yume_arasaki) · 2026-09-05
+
+Astraがライブラリなしの WebGL と GLSL で、光る細胞が分裂・変異・結合して群体となり泳ぐ生態系シミュレーションを書きました。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build a single self-contained HTML file with raw WebGL and GLSL, no libraries, that simulates an evolving 3D ocean ecosystem. Start from a primordial sea with thermal vents on a dark seabed, then let translucent bioluminescent cells appear, drift, divide and mutate in visible ways. Add predation, energy economics and natural selection, and let cells bond into multicellular colonies that grow appendages and swim as organisms. Write the full pipeline yourself: vertex and fragment shaders, procedural geometry, lighting and a volumetric fluid look. Use a slowly drifting camera like a submersible, a deep teal and green palette with glowing accents, and a minimal HUD showing elapsed time, population, species and most complex organism, plus short stage captions. Give only the vision, not implementation details. Done means life emerges unaided and runs without errors.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/yume_arasaki/status/2096040448477515874)
+
+---
+
 ### [一人称で歩いて探索できる3Dタージ・マハル](https://wandy3d.com/ja/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798.webp" width="640" alt="一人称で歩いて探索できる3Dタージ・マハル"></a>
@@ -1033,27 +1054,6 @@ Build a detailed Manhattan open-world scene in Unreal Engine and record a short 
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/mattshumer_/status/2095609734845927525)
-
----
-
-### [金魚とサンゴの間を黄色い潜水艇で進む、ブラウザ3D水槽ゲーム](https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="金魚とサンゴの間を黄色い潜水艇で進む、ブラウザ3D水槽ゲーム"></a>
-
-**GPT-6 Astra** · ゲーム · 作者 [Theo - t3.gg](https://x.com/theo) · 2026-09-03
-
-GPT-6 Astraが一発で作ったブラウザゲーム。青緑の水槽で小さな潜水艇が魚やサンゴ、海藻の間を進み、スコア表示もあります。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build a one-file browser 3D game set inside a glass aquarium tank. The player pilots a small round yellow submarine pod along a sandy floor dotted with smooth grey rocks, pink and purple corals, orange sea fans and swaying green kelp. Shoals of stylised goldfish and small coloured fish swim around and react to the pod. Use a calm teal-blue palette with light shafts from above, a rippling water surface seen from below and soft depth fog. Add a minimal HUD with a score counter, a distance readout, health or energy bars and a level title card reading Sunlit Shoals that fades in and out. Controls: keyboard to steer and move the pod, with a smooth chase camera. Give the pod a small interaction with the fish, such as scooping or scaring them, that raises the score. Model every object from simple procedural geometry so the game runs smoothly in the browser. Done means the scene loads instantly and can be played for several minutes.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/theo/status/2095599934766764338)
 
 ---
 

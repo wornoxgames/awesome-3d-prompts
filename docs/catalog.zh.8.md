@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.7.md) · 第 8 页，共 9 页 · [下一页 →](catalog.zh.9.md)
 
+### [带滑块和玻璃水箱视角的交互式风暴海洋 3D 沙盒](https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="带滑块和玻璃水箱视角的交互式风暴海洋 3D 沙盒"></a>
+
+**Claude Fable 5.1** · 互动 · 作者 [Tim Jayas](https://x.com/TimJayas) · 2026-09-01
+
+同一提示词下，Claude Fable 5.1 生成了可调雨量与闪电的风暴海面，帖子认为其效果优于 Claude Opus 5。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build an interactive 3D ocean sandbox that runs in the browser. Show a first-person view from sea level looking over rolling waves under a heavy grey storm sky, with teal water, foam, falling rain and occasional lightning strikes. Add a side control panel with sliders for swell height, wind, rainfall, lightning frequency and a storm intensity, plus a button to trigger a strike and quality presets for low, medium and high. Offer a second view that shows the sea as a cutaway block inside a glass tank so the wave shape can be seen from outside. Let the user drag to look around and scroll to change the camera. Keep the interface clean and light with small labels and readouts. Deliver one self-contained HTML file using Three.js and custom water shaders. Done means changing any slider visibly alters the waves and weather in real time without dropping the frame rate.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/TimJayas/status/2094900247000654222)
+
+---
+
 ### [带风车和瀑布的秋日漂浮体素岛](https://wandy3d.com/zh/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="带风车和瀑布的秋日漂浮体素岛"></a>
@@ -1044,27 +1065,6 @@ Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer an
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/Zmthanh/status/2079553757302710442)
-
----
-
-### [基于真实建筑数据,一条提示词在 Blender 中生成曼哈顿](https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="基于真实建筑数据,一条提示词在 Blender 中生成曼哈顿"></a>
-
-**GPT 5.6 Sol** · 场景 · 作者 [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
-
-GPT 5.6 Sol 通过 MCP 操控 Blender,用一句简短提示词生成按比例的曼哈顿,含中央公园与港口,并可飞行浏览。
-
-<details>
-<summary>提示词</summary>
-
-```text
-armá Nueva York
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/MartinPulitano/status/2079387760478073087)
 
 ---
 

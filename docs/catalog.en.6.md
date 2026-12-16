@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.5.md) · page 6 of 9 · [Next →](catalog.en.7.md)
 
+### [Evolving 3D ocean ecosystem in one HTML file with raw WebGL](https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874.webp" width="640" alt="Evolving 3D ocean ecosystem in one HTML file with raw WebGL"></a>
+
+**GPT-6 Astra** · Interactive · by [Yume\_X](https://x.com/yume_arasaki) · 2026-09-05
+
+Astra wrote a library-free WebGL and GLSL simulation in which glowing cells divide, mutate, bond into colonies and swim as organisms.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a single self-contained HTML file with raw WebGL and GLSL, no libraries, that simulates an evolving 3D ocean ecosystem. Start from a primordial sea with thermal vents on a dark seabed, then let translucent bioluminescent cells appear, drift, divide and mutate in visible ways. Add predation, energy economics and natural selection, and let cells bond into multicellular colonies that grow appendages and swim as organisms. Write the full pipeline yourself: vertex and fragment shaders, procedural geometry, lighting and a volumetric fluid look. Use a slowly drifting camera like a submersible, a deep teal and green palette with glowing accents, and a minimal HUD showing elapsed time, population, species and most complex organism, plus short stage captions. Give only the vision, not implementation details. Done means life emerges unaided and runs without errors.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/yume_arasaki/status/2096040448477515874)
+
+---
+
 ### [Explorable 3D Taj Mahal you can walk through in first person](https://wandy3d.com/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/explorable-3d-taj-mahal-you-can-walk-through-in-first-person-2096035962824335798.webp" width="640" alt="Explorable 3D Taj Mahal you can walk through in first person"></a>
@@ -1033,27 +1054,6 @@ Build a detailed Manhattan open-world scene in Unreal Engine and record a short 
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/mattshumer_/status/2095609734845927525)
-
----
-
-### [Browser 3D aquarium game: pilot a yellow submarine pod among goldfish and corals](https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="Browser 3D aquarium game: pilot a yellow submarine pod among goldfish and corals"></a>
-
-**GPT-6 Astra** · Games · by [Theo - t3.gg](https://x.com/theo) · 2026-09-03
-
-A one-shot browser game from GPT-6 Astra: a tiny submarine glides through a teal glass tank full of fish, coral and kelp, with a score HUD.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build a one-file browser 3D game set inside a glass aquarium tank. The player pilots a small round yellow submarine pod along a sandy floor dotted with smooth grey rocks, pink and purple corals, orange sea fans and swaying green kelp. Shoals of stylised goldfish and small coloured fish swim around and react to the pod. Use a calm teal-blue palette with light shafts from above, a rippling water surface seen from below and soft depth fog. Add a minimal HUD with a score counter, a distance readout, health or energy bars and a level title card reading Sunlit Shoals that fades in and out. Controls: keyboard to steer and move the pod, with a smooth chase camera. Give the pod a small interaction with the fish, such as scooping or scaring them, that raises the score. Model every object from simple procedural geometry so the game runs smoothly in the browser. Done means the scene loads instantly and can be played for several minutes.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/theo/status/2095599934766764338)
 
 ---
 

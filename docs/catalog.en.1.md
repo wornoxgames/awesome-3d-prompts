@@ -27,6 +27,27 @@ Build a browser-based 3D environment that recreates an abandoned indoor swimming
 
 ---
 
+### [Blender recreation of the historic Sutro Baths](https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/blender-recreation-of-the-historic-sutro-baths-2131470229683548483.webp" width="640" alt="Blender recreation of the historic Sutro Baths"></a>
+
+**GPT-6 Astra** · Scenes · by [Sharif Shameem](https://x.com/sharifshameem) · 2026-12-11
+
+GPT-6 Astra recreated Sutro Baths in Blender, from its glass-roofed pool hall to a sunset view above the rocky coast.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a detailed Blender scene recreating the historic Sutro Baths on the San Francisco coast. Show the large glass-and-steel bathhouse from both outside and inside: a rocky shoreline and ocean, the broad roof structure, tall gridded windows, pools, walkways, stairs, and small figures that give the interior scale. Use muted stone and metal tones, blue-green water, and warm light that shifts toward a sunset view. Create a cinematic sequence of establishing views, closer looks across the pool, and a final exterior at dusk. Deliver a Blender scene with the modeled architecture, environment, lighting, and camera animation needed to render the sequence. The result is complete when the bathhouse reads clearly as a sprawling coastal landmark and the interior pool spaces feel connected and inhabited.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/sharifshameem/status/2131470229683548483)
+
+---
+
 ### [Interactive 3D helicopter with takeoff, assembly and exploded views](https://wandy3d.com/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963.webp" width="640" alt="Interactive 3D helicopter with takeoff, assembly and exploded views"></a>
@@ -1421,27 +1442,6 @@ Build a browser sandbox game in the spirit of Minecraft that feels as close to t
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/kepochnik/status/2103524317443363241)
-
----
-
-### [Voxel Japanese garden with pagoda and cherry trees in Three.js](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="Voxel Japanese garden with pagoda and cherry trees in Three.js"></a>
-
-**Space Bunny Alpha** · Scenes · by [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
-
-A model comparison: Space Bunny Alpha and GPT-6 Astra got the same prompt for a voxel garden. Space Bunny, shown first, took more care with small details.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/marcthecreatorr/status/2103486103831339269)
 
 ---
 

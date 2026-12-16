@@ -6,6 +6,27 @@
 
 [← Previous](catalog.en.8.md) · page 9 of 9
 
+### [Manhattan built in Blender from real footprints with one prompt](https://wandy3d.com/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="Manhattan built in Blender from real footprints with one prompt"></a>
+
+**GPT 5.6 Sol** · Scenes · by [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
+
+GPT 5.6 Sol, driving Blender through MCP, produced a to-scale Manhattan flythrough from one short prompt, with Central Park and the harbor.
+
+<details>
+<summary>Prompt</summary>
+
+```text
+armá Nueva York
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/MartinPulitano/status/2079387760478073087)
+
+---
+
 ### [Voxel soccer goal animation with a scoreboard and confetti in Three.js](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-a-scoreboard-and-confetti-2079198084689723560.webp" width="640" alt="Voxel soccer goal animation with a scoreboard and confetti in Three.js"></a>

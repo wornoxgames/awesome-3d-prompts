@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.3.md) · страница 4 из 9 · [Дальше →](catalog.ru.5.md)
 
+### [Уютное болотистое озеро с хижиной рыбака на Three.js](https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="Уютное болотистое озеро с хижиной рыбака на Three.js"></a>
+
+**GPT-6 Astra** · Сцены · автор [Givros](https://x.com/givros) · 2026-09-08
+
+GPT-6 Astra собрал сцену озера через Blender и Three.js: хижина на сваях, лодка, домик на острове, камыши и кувшинки среди леса.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small island in the middle of the water, with an abandoned house hidden among the trees. Add a fishing boat beside the cabin, lily pads, reeds, jumping fish, typical wetland wildlife, a small beach, one path leading to the beach and cabin, another path returning into the forest, and a tree line around the entire scene.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/givros/status/2097343467026289039)
+
+---
+
 ### [3D-модель храма Тяньтань с разбором по слоям на Three.js](https://wandy3d.com/ru/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/temple-of-heaven-prayer-hall-3d-model-with-exploded-view-in-2097323734504017936.webp" width="640" alt="3D-модель храма Тяньтань с разбором по слоям на Three.js"></a>
@@ -1238,27 +1259,6 @@ Build an interactive solar system explorer that runs in the browser with Three.j
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/dzhohola/status/2096339041679442428)
-
----
-
-### [Низкополигональная игра про краба на острове: охота за кристаллами, Three.js](https://wandy3d.com/ru/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Низкополигональная игра про краба на острове: охота за кристаллами, Three.js"></a>
-
-**GPT-6 Astra** · Игры · автор [ZEUS⚡️](https://x.com/zeuuss_01) · 2026-09-05
-
-GPT-6 Astra сгенерировал игру на Three.js: красный краб бегает по пальмовому острову и собирает семь кристаллов, все модели созданы кодом.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build a small third-person game in Three.js, delivered as a single web project with a readme. The player is a cheerful red cartoon crab on a bright low-poly tropical island: yellow sand, turquoise water, chunky palm trees, rocks, shrubs, barrels and a wooden pier. All models must be generated in code from simple shapes, with no imported assets. A chase camera follows the crab as it scurries around. The goal shown on screen is to gather seven crystal shards scattered over the island, with a small counter in the corner. Collectibles should react to the crab by lifting off the ground and flying into it as it passes. Keep the palette saturated and playful, with soft shadows under objects. Avoid repeating the same layout or props in obvious copies. Done means the crab moves smoothly, the camera follows without clipping badly through trees, and all seven shards can be collected.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/zeuuss_01/status/2096337879173591171)
 
 ---
 

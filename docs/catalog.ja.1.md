@@ -27,6 +27,27 @@ Build a browser-based 3D environment that recreates an abandoned indoor swimming
 
 ---
 
+### [Blenderで再現した歴史的なサトロ・バス](https://wandy3d.com/ja/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/blender-recreation-of-the-historic-sutro-baths-2131470229683548483.webp" width="640" alt="Blenderで再現した歴史的なサトロ・バス"></a>
+
+**GPT-6 Astra** · シーン · 作者 [Sharif Shameem](https://x.com/sharifshameem) · 2026-12-11
+
+GPT-6 AstraがBlenderでサトロ・バスを再現。ガラス屋根のプールホールから、岩場の海岸を望む夕景まで描きます。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build a detailed Blender scene recreating the historic Sutro Baths on the San Francisco coast. Show the large glass-and-steel bathhouse from both outside and inside: a rocky shoreline and ocean, the broad roof structure, tall gridded windows, pools, walkways, stairs, and small figures that give the interior scale. Use muted stone and metal tones, blue-green water, and warm light that shifts toward a sunset view. Create a cinematic sequence of establishing views, closer looks across the pool, and a final exterior at dusk. Deliver a Blender scene with the modeled architecture, environment, lighting, and camera animation needed to render the sequence. The result is complete when the bathhouse reads clearly as a sprawling coastal landmark and the interior pool spaces feel connected and inhabited.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/sharifshameem/status/2131470229683548483)
+
+---
+
 ### [離着陸・組立・分解表示を備えたインタラクティブ3Dヘリコプター](https://wandy3d.com/ja/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-helicopter-with-takeoff-assembly-and-exploded-2113217029675085963.webp" width="640" alt="離着陸・組立・分解表示を備えたインタラクティブ3Dヘリコプター"></a>
@@ -1421,27 +1442,6 @@ Build a browser sandbox game in the spirit of Minecraft that feels as close to t
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/kepochnik/status/2103524317443363241)
-
----
-
-### [パゴダと桜のあるボクセル風日本庭園(Three.js)](https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="パゴダと桜のあるボクセル風日本庭園(Three.js)"></a>
-
-**Space Bunny Alpha** · シーン · 作者 [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
-
-比較作品:Space Bunny Alpha と GPT-6 Astra に同じ庭園プロンプトを与えた。先に紹介された Space Bunny が細部を丁寧に作り込んでいる。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/marcthecreatorr/status/2103486103831339269)
 
 ---
 

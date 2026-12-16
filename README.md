@@ -4,7 +4,7 @@
 
 Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation, each with its result. Curated by [Wandy3D](https://wandy3d.com/prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts).
 
-402 prompts · 21 models · 6 categories · updated 2026-12-15
+403 prompts · 21 models · 6 categories · updated 2026-12-16
 
 **English** · [Русский](README.ru.md) · [日本語](docs/catalog.ja.1.md) · [中文](docs/catalog.zh.1.md) · Full catalog: [Catalog 1/9](docs/catalog.en.1.md)
 
@@ -21,7 +21,7 @@ Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation
 | Category | Prompts |
 |---|---:|
 | [Games](https://wandy3d.com/prompts/categories/games?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 90 |
-| [Scenes](https://wandy3d.com/prompts/categories/scenes?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 101 |
+| [Scenes](https://wandy3d.com/prompts/categories/scenes?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 102 |
 | [Assets](https://wandy3d.com/prompts/categories/assets?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 42 |
 | [Interactive](https://wandy3d.com/prompts/categories/interactive?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 107 |
 | [Animation](https://wandy3d.com/prompts/categories/animation?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 61 |
@@ -33,7 +33,7 @@ Free 3D prompts for Claude, GPT and Kimi — games, scenes, assets and animation
 
 | Model | Prompts |
 |---|---:|
-| [GPT-6 Astra](https://wandy3d.com/prompts/models/gpt-6-astra?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 209 |
+| [GPT-6 Astra](https://wandy3d.com/prompts/models/gpt-6-astra?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 210 |
 | [Claude Fable 5.1](https://wandy3d.com/prompts/models/claude-fable-5-1?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 73 |
 | [Claude Opus 5.5](https://wandy3d.com/prompts/models/claude-opus-5-5?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 68 |
 | [Claude Opus 5](https://wandy3d.com/prompts/models/claude-opus-5?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) | 15 |
@@ -79,6 +79,27 @@ Build a browser-based 3D environment that recreates an abandoned indoor swimming
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Dimillian/status/2131676819099361417)
+
+---
+
+### [Blender recreation of the historic Sutro Baths](https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="assets/previews/blender-recreation-of-the-historic-sutro-baths-2131470229683548483.webp" width="640" alt="Blender recreation of the historic Sutro Baths"></a>
+
+**GPT-6 Astra** · Scenes · by [Sharif Shameem](https://x.com/sharifshameem) · 2026-12-11
+
+GPT-6 Astra recreated Sutro Baths in Blender, from its glass-roofed pool hall to a sunset view above the rocky coast.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a detailed Blender scene recreating the historic Sutro Baths on the San Francisco coast. Show the large glass-and-steel bathhouse from both outside and inside: a rocky shoreline and ocean, the broad roof structure, tall gridded windows, pools, walkways, stairs, and small figures that give the interior scale. Use muted stone and metal tones, blue-green water, and warm light that shifts toward a sunset view. Create a cinematic sequence of establishing views, closer looks across the pool, and a final exterior at dusk. Deliver a Blender scene with the modeled architecture, environment, lighting, and camera animation needed to render the sequence. The result is complete when the bathhouse reads clearly as a sprawling coastal landmark and the interior pool spaces feel connected and inhabited.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/blender-recreation-of-the-historic-sutro-baths-2131470229683548483?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/sharifshameem/status/2131470229683548483)
 
 ---
 
@@ -1476,27 +1497,6 @@ Build a browser sandbox game in the spirit of Minecraft that feels as close to t
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/kepochnik/status/2103524317443363241)
-
----
-
-### [Voxel Japanese garden with pagoda and cherry trees in Three.js](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="Voxel Japanese garden with pagoda and cherry trees in Three.js"></a>
-
-**Space Bunny Alpha** · Scenes · by [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
-
-A model comparison: Space Bunny Alpha and GPT-6 Astra got the same prompt for a voxel garden. Space Bunny, shown first, took more care with small details.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/marcthecreatorr/status/2103486103831339269)
 
 ---
 

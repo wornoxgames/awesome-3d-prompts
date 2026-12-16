@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.1.md) · страница 2 из 9 · [Дальше →](catalog.ru.3.md)
 
+### [Воксельный японский сад с пагодой и сакурой на Three.js](https://wandy3d.com/ru/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269.webp" width="640" alt="Воксельный японский сад с пагодой и сакурой на Three.js"></a>
+
+**Space Bunny Alpha** · Сцены · автор [Marcel](https://x.com/marcthecreatorr) · 2026-09-25
+
+Сравнение: Space Bunny Alpha и GPT-6 Astra получили один промпт на воксельный сад. Space Bunny, показанный первым, лучше проработал мелочи.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+Build a detailed voxel-style Japanese garden in Three.js, with a pagoda, tiny villagers, a flying dragon and interactive details.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/voxel-japanese-garden-with-pagoda-and-cherry-trees-in-three-2103486103831339269?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/marcthecreatorr/status/2103486103831339269)
+
+---
+
 ### [3D-пагода, по которой можно ходить: сакура, горы и ночной режим](https://wandy3d.com/ru/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/walkable-3d-pagoda-with-cherry-trees-mountains-and-a-night-2103483174957597035.webp" width="640" alt="3D-пагода, по которой можно ходить: сакура, горы и ночной режим"></a>
@@ -1746,27 +1767,6 @@ create a 3d model of wall-e in three.js.
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/marcthecreatorr/status/2101687900723106104)
-
----
-
-### [Диорама острова динозавров с разрезом лагуны в одном HTML-файле](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="Диорама острова динозавров с разрезом лагуны в одном HTML-файле"></a>
-
-**GPT-6 Astra** · Интерактив · автор [Vib3Coded](https://x.com/vib3coded) · 2026-09-20
-
-GPT-6 Astra собрала на Three.js остров Verdant: динозавры бродят, можно менять прилив, ветер и время суток, вылупить детёныша и нырнуть в лагуну.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build an interactive 3D diorama of a tropical dinosaur island as one self-contained HTML file using Three.js and WebGL. Show the island as a floating slice of land with a cutaway lagoon at its base, in soft stylised low-poly style with lush greens, teal water and warm lamp light. Populate it with roaming dinosaurs, a waterfall, palm-like trees, a small wooden hut and a marine reptile swimming in the lagoon. Add a compact control panel with sliders for tide, wind and time of day, a rain toggle, and buttons to feed the herd and hatch a baby dinosaur. Let the user orbit the island and drop the camera underwater to watch the lagoon. Include gentle looping ambient music with a mute option. Animate creatures, water, foliage and weather smoothly. Done means everything runs offline in the browser with no external assets and the sky and lighting shift convincingly between day and night.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/vib3coded/status/2101570806702559235)
 
 ---
 

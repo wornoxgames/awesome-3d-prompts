@@ -6,6 +6,27 @@
 
 [← Назад](catalog.ru.7.md) · страница 8 из 9 · [Дальше →](catalog.ru.9.md)
 
+### [Интерактивная 3D-песочница с штормовым океаном и ползунками](https://wandy3d.com/ru/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="Интерактивная 3D-песочница с штормовым океаном и ползунками"></a>
+
+**Claude Fable 5.1** · Интерактив · автор [Tim Jayas](https://x.com/TimJayas) · 2026-09-01
+
+Один промпт, две модели: Claude Fable 5.1 нарисовал штормовое море с дождём и молниями, и автор поставил его выше Claude Opus 5.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build an interactive 3D ocean sandbox that runs in the browser. Show a first-person view from sea level looking over rolling waves under a heavy grey storm sky, with teal water, foam, falling rain and occasional lightning strikes. Add a side control panel with sliders for swell height, wind, rainfall, lightning frequency and a storm intensity, plus a button to trigger a strike and quality presets for low, medium and high. Offer a second view that shows the sea as a cutaway block inside a glass tank so the wave shape can be seen from outside. Let the user drag to look around and scroll to change the camera. Keep the interface clean and light with small labels and readouts. Deliver one self-contained HTML file using Three.js and custom water shaders. Done means changing any slider visibly alters the waves and weather in real time without dropping the frame rate.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/TimJayas/status/2094900247000654222)
+
+---
+
 ### [Осенний парящий воксельный остров с мельницей и водопадом](https://wandy3d.com/ru/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/autumn-floating-voxel-island-with-a-windmill-and-waterfall-2094899802588713418.webp" width="640" alt="Осенний парящий воксельный остров с мельницей и водопадом"></a>
@@ -1044,27 +1065,6 @@ Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer an
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/Zmthanh/status/2079553757302710442)
-
----
-
-### [Манхэттен в Blender по реальным контурам зданий из одного промпта](https://wandy3d.com/ru/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087.webp" width="640" alt="Манхэттен в Blender по реальным контурам зданий из одного промпта"></a>
-
-**GPT 5.6 Sol** · Сцены · автор [Martin Puli](https://x.com/MartinPulitano) · 2026-07-21
-
-GPT 5.6 Sol через Blender MCP собрал Манхэттен в масштабе по короткому промпту: Центральный парк, гавань и пролёт камеры над районами.
-
-<details>
-<summary>Промпт</summary>
-
-```text
-armá Nueva York
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/manhattan-built-in-blender-from-real-footprints-with-one-2079387760478073087?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/MartinPulitano/status/2079387760478073087)
 
 ---
 

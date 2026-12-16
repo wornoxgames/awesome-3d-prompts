@@ -6,6 +6,27 @@
 
 [← 上一页](catalog.zh.2.md) · 第 3 页，共 9 页 · [下一页 →](catalog.zh.4.md)
 
+### [单个 HTML 文件实现的恐龙岛立体模型，含剖面泻湖](https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="单个 HTML 文件实现的恐龙岛立体模型，含剖面泻湖"></a>
+
+**GPT-6 Astra** · 互动 · 作者 [Vib3Coded](https://x.com/vib3coded) · 2026-09-20
+
+GPT-6 Astra 用 Three.js 做出 Verdant 小岛：恐龙漫步，可调潮汐、风力和昼夜，孵化幼龙，还能潜入泻湖。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build an interactive 3D diorama of a tropical dinosaur island as one self-contained HTML file using Three.js and WebGL. Show the island as a floating slice of land with a cutaway lagoon at its base, in soft stylised low-poly style with lush greens, teal water and warm lamp light. Populate it with roaming dinosaurs, a waterfall, palm-like trees, a small wooden hut and a marine reptile swimming in the lagoon. Add a compact control panel with sliders for tide, wind and time of day, a rain toggle, and buttons to feed the herd and hatch a baby dinosaur. Let the user orbit the island and drop the camera underwater to watch the lagoon. Include gentle looping ambient music with a mute option. Animate creatures, water, foliage and weather smoothly. Done means everything runs offline in the browser with no external assets and the sky and lighting shift convincingly between day and night.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/vib3coded/status/2101570806702559235)
+
+---
+
 ### [Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示](https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/robotaxi-suv-model-with-roof-lidar-in-three-js-rotating-2101325346427842909.webp" width="640" alt="Three.js 车顶带激光雷达的自动驾驶 SUV 模型旋转展示"></a>
@@ -1122,27 +1143,6 @@ Render a scene in Blender that looks like a first person VHS tape recording of s
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/chrisfirst/status/2097534290112188602)
-
----
-
-### [用 Three.js 打造的沼泽湖畔渔夫小屋 3D 场景](https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="用 Three.js 打造的沼泽湖畔渔夫小屋 3D 场景"></a>
-
-**GPT-6 Astra** · 场景 · 作者 [Givros](https://x.com/givros) · 2026-09-08
-
-GPT-6 Astra 通过 Blender 与 Three.js 生成湖景：高脚木屋、小船、岛上废屋、芦苇和睡莲，四周环绕树林。
-
-<details>
-<summary>提示词</summary>
-
-```text
-Create a cozy lake with a fisherman’s cabin on the marshy shore. Put a small island in the middle of the water, with an abandoned house hidden among the trees. Add a fishing boat beside the cabin, lily pads, reeds, jumping fish, typical wetland wildlife, a small beach, one path leading to the beach and cabin, another path returning into the forest, and a tree line around the entire scene.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/givros/status/2097343467026289039)
 
 ---
 
