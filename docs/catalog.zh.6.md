@@ -6,6 +6,48 @@
 
 [← 上一页](catalog.zh.5.md) · 第 6 页，共 9 页 · [下一页 →](catalog.zh.7.md)
 
+### [用 Three.js 制作的 Zork 3D 动作冒险重制版](https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620.webp" width="640" alt="用 Three.js 制作的 Zork 3D 动作冒险重制版"></a>
+
+**GPT-6 Astra** · 游戏 · 作者 [Ethan Mollick](https://x.com/emollick) · 2026-09-05
+
+GPT-6 Astra 把经典文字冒险改成可玩的 3D 游戏，保留原谜题并新增战斗，所有场景都用 Three.js 构建。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a browser-based 3D action-adventure game in Three.js that reimagines a classic 1970s text adventure. Keep the original story and puzzles, and add combat encounters. Model every environment and character procedurally in code: an open forest clearing with a white farmhouse and a boarded door, a dim living room with a rug, tables and bookcases, and a pitch-dark cellar. Use first-person movement and mouse look, an interaction prompt for items and doors, an inventory, and a text overlay that shows the location name and descriptive narration in a serif typeface. Use moody, realistic lighting with fog outdoors and near-black interiors that require a light source. Deliver a deployable web project that runs from a static host. Done means a player can walk from the house exterior inside, pick up items, descend to the cellar, and see the narration update by room.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/emollick/status/2096047660662722620)
+
+---
+
+### [关桥后卡车自动改道的等距 3D 配送模拟器](https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742.webp" width="640" alt="关桥后卡车自动改道的等距 3D 配送模拟器"></a>
+
+**GPT-6 Astra** · 互动 · 作者 [AgentworkflowLab](https://x.com/AgentWorkflowLa) · 2026-09-05
+
+GPT-6 Astra 在 Hermes 中做出雪镇物流模拟：关一座桥卡车改道，两座都关则无法送达，重开后恢复。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build an interactive 3D isometric delivery simulation of a small snowy town, running in the browser. Show houses, roads and two bridges in a pale blue and cream palette, with delivery trucks driving between a depot and addresses. Let the user close or reopen each bridge: trucks must reroute when one is closed, deliveries become unreachable when both are closed, and they recover when one reopens. Add a side panel with elapsed time, delivered, pending and unreachable counters, bridge toggles, a fleet speed control, a dispatch log and a delivery manifest dialog, plus pause, resume and reset buttons and a camera zoom view. Include an automated demo mode that plays the scenario. Write automated logic checks for routing and recovery. Done means all checks pass and the panel updates live.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/AgentWorkflowLa/status/2096042360513904742)
+
+---
+
 ### [单个 HTML 文件、原生 WebGL 实现的 3D 海洋进化生态系统](https://wandy3d.com/zh/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874.webp" width="640" alt="单个 HTML 文件、原生 WebGL 实现的 3D 海洋进化生态系统"></a>
@@ -1012,48 +1054,6 @@ Build a browser-based 3D mockup editor with a dark, minimal interface and orange
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/3d-laptop-mockup-editor-with-pasted-screens-camera-and-blur-2095619319690400253?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/joshmillgate/status/2095619319690400253)
-
----
-
-### [根据房源照片生成的红杉林现代豪宅电影感看房视频](https://wandy3d.com/zh/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615.webp" width="640" alt="根据房源照片生成的红杉林现代豪宅电影感看房视频"></a>
-
-**GPT-6 Astra** · 动画 · 作者 [Yunfan Ye](https://x.com/realYunfanYe) · 2026-09-03
-
-GPT-6 Astra 根据房源照片建出豪宅 3D 模型,并渲染出含片头字幕、室内漫游和黄昏航拍的宣传片,一次生成。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a cinematic real-estate promotion video from a set of listing photos of a modern luxury house. First reconstruct the house as a 3D model: a two-storey contemporary villa with flat cantilevered roofs, large glass walls, a pool, a lawn and a forest of tall redwoods around it. Furnish the interiors in a warm, minimal palette of cream, pale oak and soft stone, with a sunken round sofa lounge, a spiral staircase, a long stone kitchen island and a green plant wall. Light the scenes with warm indirect strips and a dusk sky. Then animate a camera tour of about a minute: an opening exterior shot with an elegant thin-type title card showing the address, smooth walk-throughs of the rooms, a rooftop pass, a night-time aerial over the pool and garden, and a closing title card. Render it as one continuous video with gentle ambient music. Done means the tour flows through the whole property without cuts that break continuity, and the architecture matches the supplied photos.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/realYunfanYe/status/2095612137582526615)
-
----
-
-### [在 Unreal Engine 中逐街打造的曼哈顿,从航拍到红砖立面](https://wandy3d.com/zh/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525.webp" width="640" alt="在 Unreal Engine 中逐街打造的曼哈顿,从航拍到红砖立面"></a>
-
-**GPT-6 Astra** · 场景 · 作者 [Matt Shumer](https://x.com/mattshumer_) · 2026-09-03
-
-GPT-6 Astra 在 Unreal Engine 里逐条街道搭建曼哈顿,视频从中央公园一路拍到消防梯和天际线。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a detailed Manhattan open-world scene in Unreal Engine and record a short camera sequence through it. Start with a high aerial view of the island: the rivers, the long green rectangle of the park, dense blocks and a skyline of towers. Then work street by street at ground level: red brick tenement buildings with fire escapes, arched windows and cornices, a one-way street sign, a glowing neon shop sign, parked cars and a red sports car driving along the avenue. Use natural daylight with long soft shadows, realistic materials and believable street furniture. Keep the grid layout and landmarks recognisable. Deliver the Unreal project plus a roughly thirty-second video that cuts between the aerial view, signage close-ups, facade pans, the car chase shot and a final skyline pass over the water. Done means every street you show is dressed consistently, with no empty or placeholder blocks in frame.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/mattshumer_/status/2095609734845927525)
 
 ---
 

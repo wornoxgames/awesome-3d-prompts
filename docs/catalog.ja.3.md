@@ -6,6 +6,60 @@
 
 [← 前へ](catalog.ja.2.md) · 9 ページ中 3 ページ目 · [次へ →](catalog.ja.4.md)
 
+### [Three.jsで作る層構造の断面付きインタラクティブ3D太陽サイト](https://wandy3d.com/ja/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239.webp" width="640" alt="Three.jsで作る層構造の断面付きインタラクティブ3D太陽サイト"></a>
+
+**GPT-6 Astra** · インタラクティブ · 作者 [HIX.AI](https://x.com/HIX_AI_) · 2026-09-21
+
+GPT-6 Astraが太陽の解説サイトを生成。回転とズームができ、断面図で核から コロナまでの各層を選んで説明を読めます。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+I want to build an interactive 3D Sun model website using Three.js.
+
+First, please write a Python script that can be run directly in Blender to create a highly realistic 3D model of the Sun. The model should be based on the Sun's real physical and visual characteristics, including its spherical shape, surface texture, color, plasma-like appearance, solar granulation, and glowing atmosphere. It should not look like a simple orange sphere. Please use appropriate materials, shaders, textures, and lighting effects to create a realistic solar appearance.
+
+Then, write the complete website code using Three.js. The Sun should occupy approximately 80% of the main visual area. Users should be able to rotate the Sun, move the view, and zoom in and out. The scene should include realistic lighting and glowing effects to make the Sun look dynamic and three-dimensional.
+
+Add a zoom-in button that allows users to get closer to the Sun and observe its surface details.
+
+The website should also include informative content about the Sun and its role in the solar system. The overall background should be a realistic cosmic galaxy/space environment.
+
+In addition, add a button that opens an interactive internal anatomy view of the Sun. This view should show the major layers of the Sun, such as the core, radiative zone, convection zone, photosphere, chromosphere, and corona. Each layer should have a corresponding label and a short text description. Ideally, users should be able to interact with the diagram and select different layers to view their information.
+
+Please make the website visually impressive, scientifically informative, and fully interactive, with a modern space-themed UI.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/HIX_AI_/status/2102038474752766239)
+
+---
+
+### [Three.jsのWALL-Eモデル、GPT-6 AstraとGemini 4 Proの比較](https://wandy3d.com/ja/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104.webp" width="640" alt="Three.jsのWALL-Eモデル、GPT-6 AstraとGemini 4 Proの比較"></a>
+
+**GPT-6 Astra** · アセット · 作者 [Marcel](https://x.com/marcthecreatorr) · 2026-09-20
+
+同じ一行プロンプトの比較で、GPT-6 Astraは操作パネル付きで動く黄色いWALL-Eを生成し、Gemini 4 Pro版と並べて確認できます。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+create a 3d model of wall-e in three.js.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/marcthecreatorr/status/2101687900723106104)
+
+---
+
 ### [断面ラグーン付き恐竜の島ジオラマを単一HTMLで作る](https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="断面ラグーン付き恐竜の島ジオラマを単一HTMLで作る"></a>
@@ -1101,48 +1155,6 @@ Build a Blender Python script that sets up a previsualization scene and an anima
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/blender-blockout-of-a-cat-and-robot-arm-with-multi-shot-2097675660873605422?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/TanLuAI/status/2097675660873605422)
-
----
-
-### [時間帯切替とゴールデンアワー付きのThree.js草原シーン](https://wandy3d.com/ja/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781.webp" width="640" alt="時間帯切替とゴールデンアワー付きのThree.js草原シーン"></a>
-
-**GPT-6 Astra** · シーン · 作者 [YouWare](https://x.com/YouWareAI) · 2026-09-09
-
-同じプロンプトでGPT-6 AstraとClaude Opus 5を比較。風に揺れるThree.jsの草原が、霧の朝から夕方の黄金色へ変わる。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build an interactive Three.js landscape of a wide green field seen from ground level, with thousands of animated grass blades swaying in the wind, distant hills and trees fading into haze, and a soft sky. Overlay an elegant serif headline reading a sea of green in the lower left, and a compact control panel in the corner with a time-of-day selector offering morning, afternoon and golden hour. Changing the time of day smoothly shifts sky color, fog, light direction and grass tint, from cool misty morning to warm amber light. Add gentle automatic camera movement and short camera cuts for a cinematic feel. Use fog for depth and keep the frame rate smooth. Deliver one self-contained HTML file. Done means the field looks lush and natural, the lighting transitions work without jumps, and the interface stays minimal and readable over the scene.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/YouWareAI/status/2097602565110419781)
-
----
-
-### [BlenderでレンダリングしたBackroomsの一人称VHS逃走映像](https://wandy3d.com/ja/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602.webp" width="640" alt="BlenderでレンダリングしたBackroomsの一人称VHS逃走映像"></a>
-
-**GPT-6 Astra** · アニメーション · 作者 [CHRIS FIRST](https://x.com/chrisfirst) · 2026-09-09
-
-GPT-6 AstraがBlenderで30秒のBackrooms疾走を生成。黄色い部屋と終わりのない廊下が、荒いテープ映像として流れる。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-Render a scene in Blender that looks like a first person VHS tape recording of someone walking through the Backrooms. It should feel photorealistic and the motion handheld panic. They should be looking around then begin running through the maze that is the Backrooms. Some rooms big and open and others with endless hallways. Absolute panic. 30 seconds long.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/chrisfirst/status/2097534290112188602)
 
 ---
 

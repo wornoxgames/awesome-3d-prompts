@@ -6,6 +6,60 @@
 
 [← Назад](catalog.ru.2.md) · страница 3 из 9 · [Дальше →](catalog.ru.4.md)
 
+### [Интерактивный 3D-сайт о Солнце с разрезом по слоям на Three.js](https://wandy3d.com/ru/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239.webp" width="640" alt="Интерактивный 3D-сайт о Солнце с разрезом по слоям на Three.js"></a>
+
+**GPT-6 Astra** · Интерактив · автор [HIX.AI](https://x.com/HIX_AI_) · 2026-09-21
+
+GPT-6 Astra собрала сайт о Солнце: звезду можно вращать и приближать, а в разрезе выбирать ядро, зоны и корону с описаниями.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+I want to build an interactive 3D Sun model website using Three.js.
+
+First, please write a Python script that can be run directly in Blender to create a highly realistic 3D model of the Sun. The model should be based on the Sun's real physical and visual characteristics, including its spherical shape, surface texture, color, plasma-like appearance, solar granulation, and glowing atmosphere. It should not look like a simple orange sphere. Please use appropriate materials, shaders, textures, and lighting effects to create a realistic solar appearance.
+
+Then, write the complete website code using Three.js. The Sun should occupy approximately 80% of the main visual area. Users should be able to rotate the Sun, move the view, and zoom in and out. The scene should include realistic lighting and glowing effects to make the Sun look dynamic and three-dimensional.
+
+Add a zoom-in button that allows users to get closer to the Sun and observe its surface details.
+
+The website should also include informative content about the Sun and its role in the solar system. The overall background should be a realistic cosmic galaxy/space environment.
+
+In addition, add a button that opens an interactive internal anatomy view of the Sun. This view should show the major layers of the Sun, such as the core, radiative zone, convection zone, photosphere, chromosphere, and corona. Each layer should have a corresponding label and a short text description. Ideally, users should be able to interact with the diagram and select different layers to view their information.
+
+Please make the website visually impressive, scientifically informative, and fully interactive, with a modern space-themed UI.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/interactive-3d-sun-website-with-a-layer-by-layer-cutaway-in-2102038474752766239?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/HIX_AI_/status/2102038474752766239)
+
+---
+
+### [Модель WALL-E на Three.js: GPT-6 Astra против Gemini 4 Pro](https://wandy3d.com/ru/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104.webp" width="640" alt="Модель WALL-E на Three.js: GPT-6 Astra против Gemini 4 Pro"></a>
+
+**GPT-6 Astra** · Ассеты · автор [Marcel](https://x.com/marcthecreatorr) · 2026-09-20
+
+Сравнение: один и тот же короткий промпт дал GPT-6 Astra жёлтого анимированного WALL-E с настройками, рядом версия Gemini 4 Pro.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+create a 3d model of wall-e in three.js.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/wall-e-robot-model-in-three-js-gpt-6-astra-versus-gemini-4-2101687900723106104?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/marcthecreatorr/status/2101687900723106104)
+
+---
+
 ### [Диорама острова динозавров с разрезом лагуны в одном HTML-файле](https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/dinosaur-island-diorama-with-cutaway-lagoon-in-a-single-html-2101570806702559235.webp" width="640" alt="Диорама острова динозавров с разрезом лагуны в одном HTML-файле"></a>
@@ -1101,48 +1155,6 @@ Build a Blender Python script that sets up a previsualization scene and an anima
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/blender-blockout-of-a-cat-and-robot-arm-with-multi-shot-2097675660873605422?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/TanLuAI/status/2097675660873605422)
-
----
-
-### [Травяное поле на Three.js со сменой времени суток и золотым часом](https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781.webp" width="640" alt="Травяное поле на Three.js со сменой времени суток и золотым часом"></a>
-
-**GPT-6 Astra** · Сцены · автор [YouWare](https://x.com/YouWareAI) · 2026-09-09
-
-Сравнение на одном брифе: GPT-6 Astra против Claude Opus 5. Колышущийся луг на Three.js меняется от туманного утра до золотого часа.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build an interactive Three.js landscape of a wide green field seen from ground level, with thousands of animated grass blades swaying in the wind, distant hills and trees fading into haze, and a soft sky. Overlay an elegant serif headline reading a sea of green in the lower left, and a compact control panel in the corner with a time-of-day selector offering morning, afternoon and golden hour. Changing the time of day smoothly shifts sky color, fog, light direction and grass tint, from cool misty morning to warm amber light. Add gentle automatic camera movement and short camera cuts for a cinematic feel. Use fog for depth and keep the frame rate smooth. Deliver one self-contained HTML file. Done means the field looks lush and natural, the lighting transitions work without jumps, and the interface stays minimal and readable over the scene.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/YouWareAI/status/2097602565110419781)
-
----
-
-### [Погоня от первого лица в Backrooms в стиле VHS, рендер в Blender](https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602.webp" width="640" alt="Погоня от первого лица в Backrooms в стиле VHS, рендер в Blender"></a>
-
-**GPT-6 Astra** · Анимация · автор [CHRIS FIRST](https://x.com/chrisfirst) · 2026-09-09
-
-GPT-6 Astra отрендерила в Blender 30 секунд бега по Backrooms: жёлтые залы и бесконечные коридоры на зернистой плёнке.
-
-<details>
-<summary>Промпт</summary>
-
-```text
-Render a scene in Blender that looks like a first person VHS tape recording of someone walking through the Backrooms. It should feel photorealistic and the motion handheld panic. They should be looking around then begin running through the maze that is the Backrooms. Some rooms big and open and others with endless hallways. Absolute panic. 30 seconds long.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/chrisfirst/status/2097534290112188602)
 
 ---
 

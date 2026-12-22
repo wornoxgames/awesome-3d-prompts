@@ -6,6 +6,48 @@
 
 [← 前へ](catalog.ja.7.md) · 9 ページ中 8 ページ目 · [次へ →](catalog.ja.9.md)
 
+### [歩行・運転・ミニマップ付きのローポリ オープンワールド都市ゲーム](https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338.webp" width="640" alt="歩行・運転・ミニマップ付きのローポリ オープンワールド都市ゲーム"></a>
+
+**Claude Fable 5.1** · ゲーム · 作者 [Veee](https://x.com/vikktorrrre) · 2026-09-01
+
+GTA風クローンを依頼されたClaude Fable 5.1が、歩行と車の運転、ミニマップ、手配度の星HUDを備えたブロック調の街を作りました。
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+GTA 6 clone game
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/vikktorrrre/status/2094907986942591338)
+
+---
+
+### [装備選択付きのジェットパック横スクロールシューター（Kimi K3と比較）](https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725.webp" width="640" alt="装備選択付きのジェットパック横スクロールシューター（Kimi K3と比較）"></a>
+
+**Claude Fable 5.1** · ゲーム · 作者 [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec) · 2026-09-01
+
+Claude Fable 5.1とKimi K3が同じプロンプトでMini Militia風のジェットパックシューターを制作。メニューや装備、ボット戦を比較できます。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army arena game, playable in the browser. Include a title screen with a bold logo and a menu for play, loadout, character and settings. The player is a small soldier with a jetpack who flies between floating platforms and a ground level over a layered forest-and-mountain backdrop with a glowing sun. Provide weapon selection with stat bars, a character colour customiser, a match timer, a health and fuel readout, kill and elimination messages and a score for the opposing bots. Add simple smoke and explosion effects when shots land. Keep the art flat and colourful with parallax scenery. Deliver one self-contained HTML file with keyboard and mouse controls for moving, thrusting, aiming and firing. Done means a full match can be played from the title screen to an elimination and a restart.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/0x0SojalSec/status/2094900523900219725)
+
+---
+
 ### [スライダー操作と水槽ビュー付きのインタラクティブな嵐の海3Dサンドボックス](https://wandy3d.com/ja/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="スライダー操作と水槽ビュー付きのインタラクティブな嵐の海3Dサンドボックス"></a>
@@ -1017,54 +1059,6 @@ Build a 3D cherry blossom tree; give it no prebuilt tree libraries; the model ha
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/procedural-3d-cherry-blossom-tree-with-wind-and-lighting-2080178541979664741?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/zhodonx/status/2080178541979664741)
-
----
-
-### [WebGL2で動くブラックホールのレイトレーサー（重力レンズと降着円盤）](https://wandy3d.com/ja/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205.webp" width="640" alt="WebGL2で動くブラックホールのレイトレーサー（重力レンズと降着円盤）"></a>
-
-**Kimi K3** · インタラクティブ · 作者 [Harsh](https://x.com/devloper_hs) · 2026-07-21
-
-Kimi K3が生のWebGL2でシュワルツシルト・ブラックホールを1ファイルで実装。レンズ効果の円盤、周回カメラ、調整用スライダー付きです。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-Create a complete, self-contained single HTML file (no external libraries like Three.js) that implements a real-time geodesic raytracer for a Schwarzschild black hole inspired by Gargantua.
-
-Use raw WebGL2 with GLSL ES 3.00 in a single fragment shader. Implement accurate physics: null geodesic integration with 4th-order Runge-Kutta solver, event horizon, photon sphere, accretion disk with proper rendering, gravitational lensing, Doppler beaming, and gravitational redshift effects. Target stable 60 FPS performance.
-
-Include mouse-controlled camera orbiting/zooming, and a cyberpunk-style control panel with sliders for parameters (mass, spin, disk density, view angle, etc.). Add subtle particle effects for matter falling in and dynamic lighting/shadows.
-
-The output must be 100% complete, immediately runnable in a modern browser, with no black screen, NaNs, errors, or missing features. Prioritize numerical correctness, boundary handling, solver discipline, and physical accuracy above all. Verify and comment key physics equations in the code. Make it visually stunning and interactive like a premium physics demo/game.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/devloper_hs/status/2079590483727442205)
-
----
-
-### [Three.jsで作るボクセル風サッカーのゴール演出アニメーション](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442.webp" width="640" alt="Three.jsで作るボクセル風サッカーのゴール演出アニメーション"></a>
-
-**Kimi K3** · アニメーション · 作者 [Thành](https://x.com/Zmthanh) · 2026-07-21
-
-Kimi K3がGLM-5.2との比較で勝利。1つのプロンプトで、ボクセルの選手が守備を2人かわし、カラフルなスタジアムでゴールを決めます。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/Zmthanh/status/2079553757302710442)
 
 ---
 

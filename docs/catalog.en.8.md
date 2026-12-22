@@ -6,6 +6,48 @@
 
 [← Previous](catalog.en.7.md) · page 8 of 9 · [Next →](catalog.en.9.md)
 
+### [Low-poly open-world city game with walking, driving and a minimap](https://wandy3d.com/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338.webp" width="640" alt="Low-poly open-world city game with walking, driving and a minimap"></a>
+
+**Claude Fable 5.1** · Games · by [Veee](https://x.com/vikktorrrre) · 2026-09-01
+
+Asked for a GTA-style clone, Claude Fable 5.1 produced a blocky open-world city where you walk, drive cars and watch a wanted-star HUD and minimap.
+
+<details>
+<summary>Prompt</summary>
+
+```text
+GTA 6 clone game
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/vikktorrrre/status/2094907986942591338)
+
+---
+
+### [Side-scrolling jetpack shooter with loadouts, shown against Kimi K3](https://wandy3d.com/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725.webp" width="640" alt="Side-scrolling jetpack shooter with loadouts, shown against Kimi K3"></a>
+
+**Claude Fable 5.1** · Games · by [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec) · 2026-09-01
+
+A head-to-head: Claude Fable 5.1 and Kimi K3 each built a Mini Militia-style jetpack shooter from the same prompt, with menus, loadouts and bot matches.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army arena game, playable in the browser. Include a title screen with a bold logo and a menu for play, loadout, character and settings. The player is a small soldier with a jetpack who flies between floating platforms and a ground level over a layered forest-and-mountain backdrop with a glowing sun. Provide weapon selection with stat bars, a character colour customiser, a match timer, a health and fuel readout, kill and elimination messages and a score for the opposing bots. Add simple smoke and explosion effects when shots land. Keep the art flat and colourful with parallax scenery. Deliver one self-contained HTML file with keyboard and mouse controls for moving, thrusting, aiming and firing. Done means a full match can be played from the title screen to an elimination and a restart.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/0x0SojalSec/status/2094900523900219725)
+
+---
+
 ### [Interactive 3D ocean storm sandbox with sliders and a glass-tank view](https://wandy3d.com/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/interactive-3d-ocean-storm-sandbox-with-sliders-and-a-glass-2094900247000654222.webp" width="640" alt="Interactive 3D ocean storm sandbox with sliders and a glass-tank view"></a>
@@ -1017,54 +1059,6 @@ Build a 3D cherry blossom tree; give it no prebuilt tree libraries; the model ha
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/procedural-3d-cherry-blossom-tree-with-wind-and-lighting-2080178541979664741?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/zhodonx/status/2080178541979664741)
-
----
-
-### [Real-time WebGL2 black hole raytracer with lensing and accretion disk](https://wandy3d.com/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205.webp" width="640" alt="Real-time WebGL2 black hole raytracer with lensing and accretion disk"></a>
-
-**Kimi K3** · Interactive · by [Harsh](https://x.com/devloper_hs) · 2026-07-21
-
-Kimi K3 wrote a single-file Schwarzschild black hole in raw WebGL2, with a lensed glowing disk, orbit camera and a slider panel for tuning it.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Create a complete, self-contained single HTML file (no external libraries like Three.js) that implements a real-time geodesic raytracer for a Schwarzschild black hole inspired by Gargantua.
-
-Use raw WebGL2 with GLSL ES 3.00 in a single fragment shader. Implement accurate physics: null geodesic integration with 4th-order Runge-Kutta solver, event horizon, photon sphere, accretion disk with proper rendering, gravitational lensing, Doppler beaming, and gravitational redshift effects. Target stable 60 FPS performance.
-
-Include mouse-controlled camera orbiting/zooming, and a cyberpunk-style control panel with sliders for parameters (mass, spin, disk density, view angle, etc.). Add subtle particle effects for matter falling in and dynamic lighting/shadows.
-
-The output must be 100% complete, immediately runnable in a modern browser, with no black screen, NaNs, errors, or missing features. Prioritize numerical correctness, boundary handling, solver discipline, and physical accuracy above all. Verify and comment key physics equations in the code. Make it visually stunning and interactive like a premium physics demo/game.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/real-time-webgl2-black-hole-raytracer-with-lensing-and-2079590483727442205?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/devloper_hs/status/2079590483727442205)
-
----
-
-### [Voxel soccer goal animation with celebration particles in Three.js](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442.webp" width="640" alt="Voxel soccer goal animation with celebration particles in Three.js"></a>
-
-**Kimi K3** · Animation · by [Thành](https://x.com/Zmthanh) · 2026-07-21
-
-Kimi K3 won this head-to-head with GLM-5.2: one prompt gave a voxel striker who beats two defenders and scores in a colorful stadium.
-
-<details>
-<summary>Prompt</summary>
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/voxel-soccer-goal-animation-with-celebration-particles-in-2079553757302710442?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/Zmthanh/status/2079553757302710442)
 
 ---
 

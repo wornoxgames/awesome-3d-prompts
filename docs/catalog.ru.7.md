@@ -6,6 +6,48 @@
 
 [← Назад](catalog.ru.6.md) · страница 7 из 9 · [Дальше →](catalog.ru.8.md)
 
+### [Кинематографичный видеотур по современному дому в секвойях по фото объявления](https://wandy3d.com/ru/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615.webp" width="640" alt="Кинематографичный видеотур по современному дому в секвойях по фото объявления"></a>
+
+**GPT-6 Astra** · Анимация · автор [Yunfan Ye](https://x.com/realYunfanYe) · 2026-09-03
+
+GPT-6 Astra смоделировал особняк по фото из объявления и снял промо-тур: титры, интерьеры и вечерний облёт. Результат получен с одного запроса.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build a cinematic real-estate promotion video from a set of listing photos of a modern luxury house. First reconstruct the house as a 3D model: a two-storey contemporary villa with flat cantilevered roofs, large glass walls, a pool, a lawn and a forest of tall redwoods around it. Furnish the interiors in a warm, minimal palette of cream, pale oak and soft stone, with a sunken round sofa lounge, a spiral staircase, a long stone kitchen island and a green plant wall. Light the scenes with warm indirect strips and a dusk sky. Then animate a camera tour of about a minute: an opening exterior shot with an elegant thin-type title card showing the address, smooth walk-throughs of the rooms, a rooftop pass, a night-time aerial over the pool and garden, and a closing title card. Render it as one continuous video with gentle ambient music. Done means the tour flows through the whole property without cuts that break continuity, and the architecture matches the supplied photos.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/realYunfanYe/status/2095612137582526615)
+
+---
+
+### [Манхэттен в Unreal Engine, собранный улица за улицей: от облёта до кирпичных фасадов](https://wandy3d.com/ru/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525.webp" width="640" alt="Манхэттен в Unreal Engine, собранный улица за улицей: от облёта до кирпичных фасадов"></a>
+
+**GPT-6 Astra** · Сцены · автор [Matt Shumer](https://x.com/mattshumer_) · 2026-09-03
+
+GPT-6 Astra собрал Манхэттен в Unreal Engine, прорабатывая каждую улицу. В ролике Центральный парк, пожарные лестницы и панорама небоскрёбов.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build a detailed Manhattan open-world scene in Unreal Engine and record a short camera sequence through it. Start with a high aerial view of the island: the rivers, the long green rectangle of the park, dense blocks and a skyline of towers. Then work street by street at ground level: red brick tenement buildings with fire escapes, arched windows and cornices, a one-way street sign, a glowing neon shop sign, parked cars and a red sports car driving along the avenue. Use natural daylight with long soft shadows, realistic materials and believable street furniture. Keep the grid layout and landmarks recognisable. Deliver the Unreal project plus a roughly thirty-second video that cuts between the aerial view, signage close-ups, facade pans, the car chase shot and a final skyline pass over the water. Done means every street you show is dressed consistently, with no empty or placeholder blocks in frame.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/mattshumer_/status/2095609734845927525)
+
+---
+
 ### [Браузерная 3D-игра в аквариуме: жёлтая подлодка среди золотых рыбок и кораллов](https://wandy3d.com/ru/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="Браузерная 3D-игра в аквариуме: жёлтая подлодка среди золотых рыбок и кораллов"></a>
@@ -1017,48 +1059,6 @@ Build a detailed bipedal robot model in Blender, driven by a coding agent that t
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/hard-surface-bipedal-robot-modelled-in-blender-through-mcp-2094909825561805003?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/Spectromachina/status/2094909825561805003)
-
----
-
-### [Low-poly игра с открытым городом: пешком, на машине, с миникартой](https://wandy3d.com/ru/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338.webp" width="640" alt="Low-poly игра с открытым городом: пешком, на машине, с миникартой"></a>
-
-**Claude Fable 5.1** · Игры · автор [Veee](https://x.com/vikktorrrre) · 2026-09-01
-
-По запросу на клон GTA Claude Fable 5.1 сделал блочный открытый город: можно ходить, водить машины, есть миникарта и звёзды розыска.
-
-<details>
-<summary>Промпт</summary>
-
-```text
-GTA 6 clone game
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/vikktorrrre/status/2094907986942591338)
-
----
-
-### [2D-шутер с реактивным ранцем и выбором оружия, сравнение с Kimi K3](https://wandy3d.com/ru/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725.webp" width="640" alt="2D-шутер с реактивным ранцем и выбором оружия, сравнение с Kimi K3"></a>
-
-**Claude Fable 5.1** · Игры · автор [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec) · 2026-09-01
-
-Claude Fable 5.1 и Kimi K3 по одному промпту собрали шутер в духе Mini Militia с меню, снаряжением и матчами против ботов.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army arena game, playable in the browser. Include a title screen with a bold logo and a menu for play, loadout, character and settings. The player is a small soldier with a jetpack who flies between floating platforms and a ground level over a layered forest-and-mountain backdrop with a glowing sun. Provide weapon selection with stat bars, a character colour customiser, a match timer, a health and fuel readout, kill and elimination messages and a score for the opposing bots. Add simple smoke and explosion effects when shots land. Keep the art flat and colourful with parallax scenery. Deliver one self-contained HTML file with keyboard and mouse controls for moving, thrusting, aiming and firing. Done means a full match can be played from the title screen to an elimination and a restart.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/0x0SojalSec/status/2094900523900219725)
 
 ---
 

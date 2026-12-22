@@ -6,6 +6,48 @@
 
 [← Назад](catalog.ru.3.md) · страница 4 из 9 · [Дальше →](catalog.ru.5.md)
 
+### [Травяное поле на Three.js со сменой времени суток и золотым часом](https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781.webp" width="640" alt="Травяное поле на Three.js со сменой времени суток и золотым часом"></a>
+
+**GPT-6 Astra** · Сцены · автор [YouWare](https://x.com/YouWareAI) · 2026-09-09
+
+Сравнение на одном брифе: GPT-6 Astra против Claude Opus 5. Колышущийся луг на Three.js меняется от туманного утра до золотого часа.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build an interactive Three.js landscape of a wide green field seen from ground level, with thousands of animated grass blades swaying in the wind, distant hills and trees fading into haze, and a soft sky. Overlay an elegant serif headline reading a sea of green in the lower left, and a compact control panel in the corner with a time-of-day selector offering morning, afternoon and golden hour. Changing the time of day smoothly shifts sky color, fog, light direction and grass tint, from cool misty morning to warm amber light. Add gentle automatic camera movement and short camera cuts for a cinematic feel. Use fog for depth and keep the frame rate smooth. Deliver one self-contained HTML file. Done means the field looks lush and natural, the lighting transitions work without jumps, and the interface stays minimal and readable over the scene.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/three-js-grass-field-with-a-time-of-day-switch-and-golden-2097602565110419781?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/YouWareAI/status/2097602565110419781)
+
+---
+
+### [Погоня от первого лица в Backrooms в стиле VHS, рендер в Blender](https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602.webp" width="640" alt="Погоня от первого лица в Backrooms в стиле VHS, рендер в Blender"></a>
+
+**GPT-6 Astra** · Анимация · автор [CHRIS FIRST](https://x.com/chrisfirst) · 2026-09-09
+
+GPT-6 Astra отрендерила в Blender 30 секунд бега по Backrooms: жёлтые залы и бесконечные коридоры на зернистой плёнке.
+
+<details>
+<summary>Промпт</summary>
+
+```text
+Render a scene in Blender that looks like a first person VHS tape recording of someone walking through the Backrooms. It should feel photorealistic and the motion handheld panic. They should be looking around then begin running through the maze that is the Backrooms. Some rooms big and open and others with endless hallways. Absolute panic. 30 seconds long.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/backrooms-first-person-vhs-chase-rendered-in-blender-2097534290112188602?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/chrisfirst/status/2097534290112188602)
+
+---
+
 ### [Уютное болотистое озеро с хижиной рыбака на Three.js](https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cozy-marshland-lake-with-a-fisherman-s-cabin-in-three-js-2097343467026289039.webp" width="640" alt="Уютное болотистое озеро с хижиной рыбака на Three.js"></a>
@@ -1217,48 +1259,6 @@ Build a top-down 2D tavern simulation in the browser, styled as detailed pixel a
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/pixel-art-tavern-simulation-with-ordering-staff-and-2096358854275543457?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/Rogue0114/status/2096358854275543457)
-
----
-
-### [Играющий 3D-оркестр из 43 музыкантов с единым таймером воспроизведения](https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562.webp" width="640" alt="Играющий 3D-оркестр из 43 музыкантов с единым таймером воспроизведения"></a>
-
-**GPT-6 Astra** · Интерактив · автор [Generator](https://x.com/groovestreetgen) · 2026-09-05
-
-Из запроса на мелодию для фортепиано GPT-6 Astra сделал 3D-оркестр из 15 партий с дирижёром и свободной камерой.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build a playable 3D orchestra scene in the browser. Start from an original short piano melody and expand it into a 15-part arrangement performed by 43 musicians and a conductor. Place a grand piano with its pianist near the front, string, wind and brass sections in arc formation around it, and a conductor's podium, all on a round grey stage ringed by tall pale acoustic panels against a black background. Every musician is a simple posed figure with its instrument and animates in time with its part. One shared playback clock drives all parts so the music and the movement stay in sync. Add play and pause, and camera controls to orbit, zoom and pan around the stage. Keep a neutral grey, cream and orange palette with clear soft lighting. Deliver it as a single web page with synthesized audio. Done when all 15 parts play together and the camera can circle the ensemble.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/groovestreetgen/status/2096354461652488562)
-
----
-
-### [Солнечная система в браузере: 8 планет, 20 спутников и планировщик полёта](https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428.webp" width="640" alt="Солнечная система в браузере: 8 планет, 20 спутников и планировщик полёта"></a>
-
-**GPT-6 Astra** · Интерактив · автор [Andromedus](https://x.com/dzhohola) · 2026-09-05
-
-GPT-6 Astra собрал на Three.js Солнечную систему: 8 планет, 20 спутников, плавные перелёты камеры и панель планирования полёта.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build an interactive solar system explorer that runs in the browser with Three.js and WebGL. Show the Sun, eight planets and about twenty moons on orbit lines, with textured spheres and Saturn's rings. Use a dark, minimal interface: a left list of bodies to select, a large title and a short description with key stats at the bottom of the view, and a right panel for a simplified spaceflight planner where the user picks a origin and destination and sees an estimated travel time in days. Selecting a body makes the camera glide smoothly from the system overview to a close view of it, and the user can also orbit and zoom the camera freely. Keep planets and moons moving along their orbits. Deliver a working web page with all assets loaded locally or procedurally. Done means you can fly from the Sun to Earth, its Moon and Saturn, read the stats, and get a travel estimate between two planets.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/dzhohola/status/2096339041679442428)
 
 ---
 

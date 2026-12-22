@@ -6,6 +6,48 @@
 
 第 1 页，共 9 页 · [下一页 →](catalog.zh.2.md)
 
+### [从红杉林连续缩放至原子尺度](https://wandy3d.com/zh/prompts/continuous-zoom-from-a-redwood-forest-to-the-atomic-scale-2135097194029949001?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/continuous-zoom-from-a-redwood-forest-to-the-atomic-scale-2135097194029949001?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/continuous-zoom-from-a-redwood-forest-to-the-atomic-scale-2135097194029949001.webp" width="640" alt="从红杉林连续缩放至原子尺度"></a>
+
+**Claude Opus 5.6** · 动画 · 作者 [Claude](https://x.com/claudeai) · 2026-12-21
+
+Claude Opus 5.6用代码制作了从阳光下的红杉林穿过植物细胞直至原子的连续缩放，并以比例尺标示尺度变化。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a code-driven scientific visualization as one continuous zoom from a redwood forest down to the atomic scale. Show the forest canopy first, then move through a forest floor and fern, into plant tissue and cells, and onward to microorganisms and atoms. Keep the imagery green and organic at the smaller scales, with warm sunlight and atmospheric haze in the forest scenes. Add a readable scale bar that updates as the view changes, moving from meters through micrometers and nanometers. Make the zoom feel like a connected journey rather than a sequence of unrelated cuts, and finish with a view at atomic scale. Deliver a rendered video or playable visualization that makes the change in scale clear throughout.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/continuous-zoom-from-a-redwood-forest-to-the-atomic-scale-2135097194029949001?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/claudeai/status/2135097194029949001)
+
+---
+
+### [有花田、直升机和龙的低多边形愿望世界](https://wandy3d.com/zh/prompts/low-poly-wish-world-with-flowers-a-helicopter-and-a-dragon-2135022276420538420?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/low-poly-wish-world-with-flowers-a-helicopter-and-a-dragon-2135022276420538420?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-wish-world-with-flowers-a-helicopter-and-a-dragon-2135022276420538420.webp" width="640" alt="有花田、直升机和龙的低多边形愿望世界"></a>
+
+**GPT-6 Astra** · 游戏 · 作者 [George](https://x.com/georgexenosai) · 2026-12-21
+
+GPT-6 Astra打造了色彩明快的愿望游戏世界：花田转入玩具风小镇，随后出现直升机和龙。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a colorful, low-poly wish world that shifts between a flower-filled landscape, a small town, and a fantastical scene with a helicopter and dragon. Use a warm sunset palette of pink, orange, violet, and teal, with distant mountains, floating planets, and abundant red and white flowers. Show the world from an immersive viewpoint in some scenes and from a wider view in others. Include on-screen wish input as part of the presentation, with examples that correspond to visible changes such as a boat, a helicopter, or a smaller dragon. Make the environments feel playful and cohesive, with simple stylized geometry and clear silhouettes. Deliver a playable or rendered interactive game sequence that demonstrates the wish-driven world changing on screen.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/low-poly-wish-world-with-flowers-a-helicopter-and-a-dragon-2135022276420538420?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/georgexenosai/status/2135022276420538420)
+
+---
+
 ### [光影电影感十足的废弃室内泳池](https://wandy3d.com/zh/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/abandoned-indoor-pool-with-cinematic-global-illumination-2131676819099361417.webp" width="640" alt="光影电影感十足的废弃室内泳池"></a>
@@ -1320,128 +1362,6 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/motion-design-reel-coded-in-python-bouncing-ball-cube-grid-2103847239885939019?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/Dannnnnok/status/2103847239885939019)
-
----
-
-### [音乐应用宣传片：界面卡片、搜索与标志收尾动画](https://wandy3d.com/zh/prompts/music-app-promo-film-with-ui-cards-search-and-a-logo-reveal-2103801834930606193?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/music-app-promo-film-with-ui-cards-search-and-a-logo-reveal-2103801834930606193?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/music-app-promo-film-with-ui-cards-search-and-a-logo-reveal-2103801834930606193.webp" width="640" alt="音乐应用宣传片：界面卡片、搜索与标志收尾动画"></a>
-
-**Claude Opus 5.5** · 动画 · 作者 [Brain](https://x.com/brainextends) · 2026-09-26
-
-Claude Opus 5.5 用代码生成18秒产品风短片：深色圆角舞台、液态玻璃专辑封面和结尾品牌字标。
-
-<details>
-<summary>提示词</summary>
-
-```text
-Create a complete, polished Spotify-themed motion graphics video from the following brief. This prompt is self-contained: no reference video or supplied assets are required.
-
-<deliverables> An 18-second MP4 at 1920×1080 and true 60 fps, with music and subtle sound effects Complete editable source Build, render, inspect, and refine the animation before delivering it Do not stop at a storyboard, still images, or an implementation plan </deliverables>
-<art_direction>
-A premium music-product film presented inside a large, nearly black rounded rectangular stage
-The stage occupies roughly 80% of the canvas width and 75% of its height, centered horizontally and slightly below the vertical center
-Outside the stage, use a soft atmospheric green background: luminous emerald near the upper-left corner, deeper forest green toward the sides, fading to near-black at the bottom
-Inside the stage:
-Near-black background
-White primary typography
-Muted gray secondary text
-Spotify green # 1ED760 for emphasis and controls
-One clean sans-serif font, such as Geist or Inter
-Consistent icon strokes and restrained shadows
-Keep compositions compact and centered, with substantial negative space
-Text should feel like music-product advertising, not oversized presentation headings
-Do not add an outer caption, creator watermark, decorative footer, or progress counter
-</art_direction>
-
-<artwork> Create original square album artwork for a fictional track called “Glass Tides” by “AURA”
-The hero cover is an abstract macro image of flowing pearlescent liquid silk and molten glass
-Use pastel lavender, powder cyan, blush pink, champagne gold, and subtle mint
-Include broad three-dimensional folds, realistic reflective highlights, delicate striations, and a prominent sweeping S-shaped fold
-Fill the square edge to edge
-No text, logo, or border on this hero artwork
-Use this same artwork consistently throughout the film
-
-Create additional designed playlist sleeves:
-“Late Nights” in mustard yellow
-“Good Energy” in pink
-“Deep Focus” in blue
-“Daily Mix 1”, “Daily Mix 2”, and “Daily Mix 3” in complementary colors
-
-These should look like finished graphic-design covers, with bold typography and simple geometric motifs
-</artwork>
-
-<timeline> 0.0–0.6 seconds: A green Spotify icon grows smoothly into the center of the dark stage Give it a confident arrival with minimal overshoot
-0.6–1.5 seconds:
-The icon transitions into a small Spotify identity above two centered lines:
-“Discover”
-“new music”
-The first line is white; the second is green
-Reveal them with short masked vertical movements
-1.5–2.4 seconds:
-A stylized Spotify desktop interface rises into view
-Show a slim sidebar, “Made for you”, three album cards, and small supporting rows
-Use a subtle perspective tilt during the entrance, settling toward a frontal view
-2.4–3.2 seconds:
-Move closer to the three featured covers
-Show “New for you” above them
-Keep the artwork crisp, with short album titles beneath
-A narrow rounded player bar now anchors the bottom of the stage
-3.2–4.0 seconds:
-The featured cards withdraw into a compact “Fresh finds” list
-Reveal four song rows with a slight stagger
-Each row contains a thumbnail, short track title, artist, and a small menu icon
-4.0–4.9 seconds:
-Transition into a horizontal strip of colorful playlist covers
-Heading: “Every mood”
-Supporting line: “Find what moves you”
-The strip slides smoothly sideways, with edge cards partially cropped by the stage
-4.9–5.8 seconds:
-A compact search field appears
-Type “Glass Tides”
-Reveal one selected result beneath it, with the iridescent artwork, “AURA”, and a green play icon
-
-5.8–6.6 seconds:
-The selected artwork expands into a large centered cover
-Reveal “Glass Tides” underneath, followed by “AURA” in green
-Keep the player bar visible
-6.6–7.5 seconds:
-The same cover slides left
-Track information appears on the right:
-“Glass Tides”
-“AURA”
-“A new frequency”
-Add a rounded green Play button
-Coordinate the cover movement and text reveals
-7.5–8.3 seconds:
-```
-
-[……（以下省略，完整提示词见 Wandy3D）](https://wandy3d.com/zh/prompts/music-app-promo-film-with-ui-cards-search-and-a-logo-reveal-2103801834930606193?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/music-app-promo-film-with-ui-cards-search-and-a-logo-reveal-2103801834930606193?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/brainextends/status/2103801834930606193)
-
----
-
-### [单文件 WebGL2 体素生存沙盒：合成、生物与昼夜循环](https://wandy3d.com/zh/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241.webp" width="640" alt="单文件 WebGL2 体素生存沙盒：合成、生物与昼夜循环"></a>
-
-**Claude Opus 5.5** · 游戏 · 作者 [kepo](https://x.com/kepochnik) · 2026-09-25
-
-Claude Opus 5.5 用单个 HTML 写出完整的方块生存游戏，不依赖库：无限生物群系、合成、工具和昼夜变化。
-
-<details>
-<summary>提示词</summary>
-
-```text
-Build a browser sandbox game in the spirit of Minecraft that feels as close to the original as possible. All in-game text in English. Controls: keyboard and mouse (desktop).  TECH - A single HTML file, plain WebGL2, no third-party libraries. - All 16×16 textures generated in code as pixel art (stone, dirt, grass, planks, leaves, ores, glass, water, lava, etc.). - Sounds synthesized with WebAudio: digging, footsteps, placing blocks, damage, mobs, explosions, calm background music.  WORLD - Infinite world made of 16×16×128 chunks, with a seed. - Biomes: plains, forest, birch forest, taiga, snowy tundra, desert, mountains, oceans, beaches. - Caves (winding tunnels and large caverns), lava at the lower levels, ores by depth: coal, iron, gold, diamonds. - Three tree types, tall grass, flowers, cacti, sugar cane, pumpkins. - Minecraft-style lighting: sky light and block light (torches, glowstone, lava) that spreads cell by cell, with smooth lighting and ambient occlusion. - Day/night cycle: sun, moon, stars, sunsets, 3D clouds, distance fog, rain. - Water and lava flow by levels; two sources make infinite water; water + lava make obsidian or cobblestone. Sand and gravel fall.  PLAYER - First person, collisions, jumping, sprinting, sneaking (doesn't fall off edges), swimming, ladders, fall damage. - Block breaking with crack stages and particles; break time depends on the tool. - Visible hand and held item with a swing animation. Third-person view on F5.  SURVIVAL - Health, hunger, saturation, air underwater. - Tools in 5 materials with durability, armor in 4 materials. - Inventory with 2×2 crafting, 3×3 crafting table, furnace with fuel, chests, bed (skip the night and set spawn). - Item drops, death and respawn. - Mobs: pigs, cows, sheep, chickens (breeding, shearing); at night zombies, skeletons with bows, spiders. Zombies and skeletons burn in sunlight. - Farming: hoe, seeds, wheat growth, bread. Doors, fences, fence gates, TNT.  CREATIVE - Flying on double-tap Space, instant block breaking, a catalog of all blocks with tabs and search.  UI - Title screen with a world panorama, world list (create / delete / play), options (FOV, render distance, sensitivity, sound, brightness, GUI scale). - Pause menu, death screen, HUD (hotbar, hearts, hunger, armor, air bubbles), F3 debug screen. - Chat with commands: /gamemode, /time, /give, /tp, /summon, /weather. - Worlds saved in localStorage.  RESTRICTIONS - Do not use Minecraft's name, logo, textures or characters (Steve, Creeper, etc.): give the game its own name and design your own mobs.  TESTING - Run the game in a headless browser, check every system and fix bugs before delivering.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/single-file-webgl2-voxel-survival-sandbox-with-crafting-and-2103524317443363241?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/kepochnik/status/2103524317443363241)
 
 ---
 

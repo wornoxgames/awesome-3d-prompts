@@ -6,6 +6,48 @@
 
 [← Назад](catalog.ru.4.md) · страница 5 из 9 · [Дальше →](catalog.ru.6.md)
 
+### [Играющий 3D-оркестр из 43 музыкантов с единым таймером воспроизведения](https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562.webp" width="640" alt="Играющий 3D-оркестр из 43 музыкантов с единым таймером воспроизведения"></a>
+
+**GPT-6 Astra** · Интерактив · автор [Generator](https://x.com/groovestreetgen) · 2026-09-05
+
+Из запроса на мелодию для фортепиано GPT-6 Astra сделал 3D-оркестр из 15 партий с дирижёром и свободной камерой.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build a playable 3D orchestra scene in the browser. Start from an original short piano melody and expand it into a 15-part arrangement performed by 43 musicians and a conductor. Place a grand piano with its pianist near the front, string, wind and brass sections in arc formation around it, and a conductor's podium, all on a round grey stage ringed by tall pale acoustic panels against a black background. Every musician is a simple posed figure with its instrument and animates in time with its part. One shared playback clock drives all parts so the music and the movement stay in sync. Add play and pause, and camera controls to orbit, zoom and pan around the stage. Keep a neutral grey, cream and orange palette with clear soft lighting. Deliver it as a single web page with synthesized audio. Done when all 15 parts play together and the camera can circle the ensemble.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/groovestreetgen/status/2096354461652488562)
+
+---
+
+### [Солнечная система в браузере: 8 планет, 20 спутников и планировщик полёта](https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428.webp" width="640" alt="Солнечная система в браузере: 8 планет, 20 спутников и планировщик полёта"></a>
+
+**GPT-6 Astra** · Интерактив · автор [Andromedus](https://x.com/dzhohola) · 2026-09-05
+
+GPT-6 Astra собрал на Three.js Солнечную систему: 8 планет, 20 спутников, плавные перелёты камеры и панель планирования полёта.
+
+<details>
+<summary>Бриф от Wandy3D</summary>
+
+```text
+Build an interactive solar system explorer that runs in the browser with Three.js and WebGL. Show the Sun, eight planets and about twenty moons on orbit lines, with textured spheres and Saturn's rings. Use a dark, minimal interface: a left list of bodies to select, a large title and a short description with key stats at the bottom of the view, and a right panel for a simplified spaceflight planner where the user picks a origin and destination and sees an estimated travel time in days. Selecting a body makes the camera glide smoothly from the system overview to a close view of it, and the user can also orbit and zoom the camera freely. Keep planets and moons moving along their orbits. Deliver a working web page with all assets loaded locally or procedurally. Done means you can fly from the Sun to Earth, its Moon and Saturn, read the stats, and get a travel estimate between two planets.
+```
+
+</details>
+
+[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/dzhohola/status/2096339041679442428)
+
+---
+
 ### [Низкополигональная игра про краба на острове: охота за кристаллами, Three.js](https://wandy3d.com/ru/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ru/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Низкополигональная игра про краба на острове: охота за кристаллами, Three.js"></a>
@@ -1041,48 +1083,6 @@ When details are unspecified, choose whatever produces the most impressive, ener
 </details>
 
 [Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/3d-sonic-style-speed-platformer-on-a-tropical-coast-in-godot-2096056285896536086?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/AiBattle_/status/2096056285896536086)
-
----
-
-### [3D-ремейк Zork с боями и головоломками на Three.js](https://wandy3d.com/ru/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620.webp" width="640" alt="3D-ремейк Zork с боями и головоломками на Three.js"></a>
-
-**GPT-6 Astra** · Игры · автор [Ethan Mollick](https://x.com/emollick) · 2026-09-05
-
-GPT-6 Astra превратил классическую текстовую игру в 3D: оригинальные загадки, новые сражения и все декорации собраны на Three.js.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build a browser-based 3D action-adventure game in Three.js that reimagines a classic 1970s text adventure. Keep the original story and puzzles, and add combat encounters. Model every environment and character procedurally in code: an open forest clearing with a white farmhouse and a boarded door, a dim living room with a rug, tables and bookcases, and a pitch-dark cellar. Use first-person movement and mouse look, an interaction prompt for items and doors, an inventory, and a text overlay that shows the location name and descriptive narration in a serif typeface. Use moody, realistic lighting with fog outdoors and near-black interiors that require a light source. Deliver a deployable web project that runs from a static host. Done means a player can walk from the house exterior inside, pick up items, descend to the cellar, and see the narration update by room.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/emollick/status/2096047660662722620)
-
----
-
-### [Изометрический 3D-симулятор доставки: закрытые мосты меняют маршруты](https://wandy3d.com/ru/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ru/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742.webp" width="640" alt="Изометрический 3D-симулятор доставки: закрытые мосты меняют маршруты"></a>
-
-**GPT-6 Astra** · Интерактив · автор [AgentworkflowLab](https://x.com/AgentWorkflowLa) · 2026-09-05
-
-GPT-6 Astra собрал в Hermes симулятор логистики заснеженного города: закрыли мост — грузовики едут в объезд, закрыли оба — доставка невозможна.
-
-<details>
-<summary>Бриф от Wandy3D</summary>
-
-```text
-Build an interactive 3D isometric delivery simulation of a small snowy town, running in the browser. Show houses, roads and two bridges in a pale blue and cream palette, with delivery trucks driving between a depot and addresses. Let the user close or reopen each bridge: trucks must reroute when one is closed, deliveries become unreachable when both are closed, and they recover when one reopens. Add a side panel with elapsed time, delivered, pending and unreachable counters, bridge toggles, a fleet speed control, a dispatch log and a delivery manifest dialog, plus pause, resume and reset buttons and a camera zoom view. Include an automated demo mode that plays the scenario. Write automated logic checks for routing and recovery. Done means all checks pass and the panel updates live.
-```
-
-</details>
-
-[Открыть на Wandy3D ↗](https://wandy3d.com/ru/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Исходный пост](https://x.com/AgentWorkflowLa/status/2096042360513904742)
 
 ---
 

@@ -6,6 +6,48 @@
 
 [← Previous](catalog.en.5.md) · page 6 of 9 · [Next →](catalog.en.7.md)
 
+### [3D action-adventure remake of Zork built in Three.js](https://wandy3d.com/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620.webp" width="640" alt="3D action-adventure remake of Zork built in Three.js"></a>
+
+**GPT-6 Astra** · Games · by [Ethan Mollick](https://x.com/emollick) · 2026-09-05
+
+GPT-6 Astra turned the classic text adventure into a playable 3D game with the original puzzles, new fight scenes and all scenery built in Three.js.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build a browser-based 3D action-adventure game in Three.js that reimagines a classic 1970s text adventure. Keep the original story and puzzles, and add combat encounters. Model every environment and character procedurally in code: an open forest clearing with a white farmhouse and a boarded door, a dim living room with a rug, tables and bookcases, and a pitch-dark cellar. Use first-person movement and mouse look, an interaction prompt for items and doors, an inventory, and a text overlay that shows the location name and descriptive narration in a serif typeface. Use moody, realistic lighting with fog outdoors and near-black interiors that require a light source. Deliver a deployable web project that runs from a static host. Done means a player can walk from the house exterior inside, pick up items, descend to the cellar, and see the narration update by room.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/emollick/status/2096047660662722620)
+
+---
+
+### [Isometric 3D delivery simulator where closed bridges reroute trucks](https://wandy3d.com/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742.webp" width="640" alt="Isometric 3D delivery simulator where closed bridges reroute trucks"></a>
+
+**GPT-6 Astra** · Interactive · by [AgentworkflowLab](https://x.com/AgentWorkflowLa) · 2026-09-05
+
+GPT-6 Astra built a snowy-town logistics sim in Hermes: close a bridge and trucks reroute, close both and orders become unreachable.
+
+<details>
+<summary>Build brief by Wandy3D</summary>
+
+```text
+Build an interactive 3D isometric delivery simulation of a small snowy town, running in the browser. Show houses, roads and two bridges in a pale blue and cream palette, with delivery trucks driving between a depot and addresses. Let the user close or reopen each bridge: trucks must reroute when one is closed, deliveries become unreachable when both are closed, and they recover when one reopens. Add a side panel with elapsed time, delivered, pending and unreachable counters, bridge toggles, a fleet speed control, a dispatch log and a delivery manifest dialog, plus pause, resume and reset buttons and a camera zoom view. Include an automated demo mode that plays the scenario. Write automated logic checks for routing and recovery. Done means all checks pass and the panel updates live.
+```
+
+</details>
+
+[View on Wandy3D ↗](https://wandy3d.com/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/AgentWorkflowLa/status/2096042360513904742)
+
+---
+
 ### [Evolving 3D ocean ecosystem in one HTML file with raw WebGL](https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/prompts/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/evolving-3d-ocean-ecosystem-in-one-html-file-with-raw-webgl-2096040448477515874.webp" width="640" alt="Evolving 3D ocean ecosystem in one HTML file with raw WebGL"></a>
@@ -1012,48 +1054,6 @@ Build a browser-based 3D mockup editor with a dark, minimal interface and orange
 </details>
 
 [View on Wandy3D ↗](https://wandy3d.com/prompts/3d-laptop-mockup-editor-with-pasted-screens-camera-and-blur-2095619319690400253?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/joshmillgate/status/2095619319690400253)
-
----
-
-### [Cinematic real-estate tour of a modern redwood estate built from listing photos](https://wandy3d.com/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615.webp" width="640" alt="Cinematic real-estate tour of a modern redwood estate built from listing photos"></a>
-
-**GPT-6 Astra** · Animation · by [Yunfan Ye](https://x.com/realYunfanYe) · 2026-09-03
-
-GPT-6 Astra modeled a luxury house from listing photos and rendered a promo tour with title cards, interiors and a dusk aerial. A one-shot result.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build a cinematic real-estate promotion video from a set of listing photos of a modern luxury house. First reconstruct the house as a 3D model: a two-storey contemporary villa with flat cantilevered roofs, large glass walls, a pool, a lawn and a forest of tall redwoods around it. Furnish the interiors in a warm, minimal palette of cream, pale oak and soft stone, with a sunken round sofa lounge, a spiral staircase, a long stone kitchen island and a green plant wall. Light the scenes with warm indirect strips and a dusk sky. Then animate a camera tour of about a minute: an opening exterior shot with an elegant thin-type title card showing the address, smooth walk-throughs of the rooms, a rooftop pass, a night-time aerial over the pool and garden, and a closing title card. Render it as one continuous video with gentle ambient music. Done means the tour flows through the whole property without cuts that break continuity, and the architecture matches the supplied photos.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/realYunfanYe/status/2095612137582526615)
-
----
-
-### [Street-by-street Manhattan built in Unreal Engine, from aerial view to brick facades](https://wandy3d.com/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525.webp" width="640" alt="Street-by-street Manhattan built in Unreal Engine, from aerial view to brick facades"></a>
-
-**GPT-6 Astra** · Scenes · by [Matt Shumer](https://x.com/mattshumer_) · 2026-09-03
-
-GPT-6 Astra assembled a Manhattan in Unreal Engine, detailing one street at a time. The clip runs from Central Park to fire escapes and a skyline.
-
-<details>
-<summary>Build brief by Wandy3D</summary>
-
-```text
-Build a detailed Manhattan open-world scene in Unreal Engine and record a short camera sequence through it. Start with a high aerial view of the island: the rivers, the long green rectangle of the park, dense blocks and a skyline of towers. Then work street by street at ground level: red brick tenement buildings with fire escapes, arched windows and cornices, a one-way street sign, a glowing neon shop sign, parked cars and a red sports car driving along the avenue. Use natural daylight with long soft shadows, realistic materials and believable street furniture. Keep the grid layout and landmarks recognisable. Deliver the Unreal project plus a roughly thirty-second video that cuts between the aerial view, signage close-ups, facade pans, the car chase shot and a final skyline pass over the water. Done means every street you show is dressed consistently, with no empty or placeholder blocks in frame.
-```
-
-</details>
-
-[View on Wandy3D ↗](https://wandy3d.com/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [Original post](https://x.com/mattshumer_/status/2095609734845927525)
 
 ---
 

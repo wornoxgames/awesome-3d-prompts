@@ -6,6 +6,48 @@
 
 [← 前へ](catalog.ja.6.md) · 9 ページ中 7 ページ目 · [次へ →](catalog.ja.8.md)
 
+### [物件写真から作った、レッドウッドの邸宅を巡るシネマティックな内覧ツアー](https://wandy3d.com/ja/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615.webp" width="640" alt="物件写真から作った、レッドウッドの邸宅を巡るシネマティックな内覧ツアー"></a>
+
+**GPT-6 Astra** · アニメーション · 作者 [Yunfan Ye](https://x.com/realYunfanYe) · 2026-09-03
+
+GPT-6 Astraが物件写真から邸宅を3Dモデル化し、タイトル、室内、夕暮れの空撮を備えたPRツアー動画を生成。一発生成の例です。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build a cinematic real-estate promotion video from a set of listing photos of a modern luxury house. First reconstruct the house as a 3D model: a two-storey contemporary villa with flat cantilevered roofs, large glass walls, a pool, a lawn and a forest of tall redwoods around it. Furnish the interiors in a warm, minimal palette of cream, pale oak and soft stone, with a sunken round sofa lounge, a spiral staircase, a long stone kitchen island and a green plant wall. Light the scenes with warm indirect strips and a dusk sky. Then animate a camera tour of about a minute: an opening exterior shot with an elegant thin-type title card showing the address, smooth walk-throughs of the rooms, a rooftop pass, a night-time aerial over the pool and garden, and a closing title card. Render it as one continuous video with gentle ambient music. Done means the tour flows through the whole property without cuts that break continuity, and the architecture matches the supplied photos.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/cinematic-real-estate-tour-of-a-modern-redwood-estate-built-2095612137582526615?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/realYunfanYe/status/2095612137582526615)
+
+---
+
+### [Unreal Engineで通り単位に作り込んだマンハッタン、空撮からレンガ壁まで](https://wandy3d.com/ja/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/ja/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525.webp" width="640" alt="Unreal Engineで通り単位に作り込んだマンハッタン、空撮からレンガ壁まで"></a>
+
+**GPT-6 Astra** · シーン · 作者 [Matt Shumer](https://x.com/mattshumer_) · 2026-09-03
+
+GPT-6 AstraがUnreal Engine上でマンハッタンを一本ずつ通りを仕上げて構築。セントラルパークから非常階段、スカイラインまで映します。
+
+<details>
+<summary>Wandy3D による制作ブリーフ</summary>
+
+```text
+Build a detailed Manhattan open-world scene in Unreal Engine and record a short camera sequence through it. Start with a high aerial view of the island: the rivers, the long green rectangle of the park, dense blocks and a skyline of towers. Then work street by street at ground level: red brick tenement buildings with fire escapes, arched windows and cornices, a one-way street sign, a glowing neon shop sign, parked cars and a red sports car driving along the avenue. Use natural daylight with long soft shadows, realistic materials and believable street furniture. Keep the grid layout and landmarks recognisable. Deliver the Unreal project plus a roughly thirty-second video that cuts between the aerial view, signage close-ups, facade pans, the car chase shot and a final skyline pass over the water. Done means every street you show is dressed consistently, with no empty or placeholder blocks in frame.
+```
+
+</details>
+
+[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/street-by-street-manhattan-built-in-unreal-engine-from-2095609734845927525?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/mattshumer_/status/2095609734845927525)
+
+---
+
 ### [金魚とサンゴの間を黄色い潜水艇で進む、ブラウザ3D水槽ゲーム](https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/ja/prompts/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-3d-aquarium-game-pilot-a-yellow-submarine-pod-among-2095599934766764338.webp" width="640" alt="金魚とサンゴの間を黄色い潜水艇で進む、ブラウザ3D水槽ゲーム"></a>
@@ -1017,48 +1059,6 @@ Build a detailed bipedal robot model in Blender, driven by a coding agent that t
 </details>
 
 [Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/hard-surface-bipedal-robot-modelled-in-blender-through-mcp-2094909825561805003?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/Spectromachina/status/2094909825561805003)
-
----
-
-### [歩行・運転・ミニマップ付きのローポリ オープンワールド都市ゲーム](https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338.webp" width="640" alt="歩行・運転・ミニマップ付きのローポリ オープンワールド都市ゲーム"></a>
-
-**Claude Fable 5.1** · ゲーム · 作者 [Veee](https://x.com/vikktorrrre) · 2026-09-01
-
-GTA風クローンを依頼されたClaude Fable 5.1が、歩行と車の運転、ミニマップ、手配度の星HUDを備えたブロック調の街を作りました。
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-GTA 6 clone game
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/low-poly-open-world-city-game-with-walking-driving-and-a-2094907986942591338?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/vikktorrrre/status/2094907986942591338)
-
----
-
-### [装備選択付きのジェットパック横スクロールシューター（Kimi K3と比較）](https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725.webp" width="640" alt="装備選択付きのジェットパック横スクロールシューター（Kimi K3と比較）"></a>
-
-**Claude Fable 5.1** · ゲーム · 作者 [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec) · 2026-09-01
-
-Claude Fable 5.1とKimi K3が同じプロンプトでMini Militia風のジェットパックシューターを制作。メニューや装備、ボット戦を比較できます。
-
-<details>
-<summary>Wandy3D による制作ブリーフ</summary>
-
-```text
-Build a 2D side-scrolling jetpack shooter in the spirit of a classic doodle-army arena game, playable in the browser. Include a title screen with a bold logo and a menu for play, loadout, character and settings. The player is a small soldier with a jetpack who flies between floating platforms and a ground level over a layered forest-and-mountain backdrop with a glowing sun. Provide weapon selection with stat bars, a character colour customiser, a match timer, a health and fuel readout, kill and elimination messages and a score for the opposing bots. Add simple smoke and explosion effects when shots land. Keep the art flat and colourful with parallax scenery. Deliver one self-contained HTML file with keyboard and mouse controls for moving, thrusting, aiming and firing. Done means a full match can be played from the title screen to an elimination and a restart.
-```
-
-</details>
-
-[Wandy3D で見る ↗](https://wandy3d.com/ja/prompts/side-scrolling-jetpack-shooter-with-loadouts-shown-against-2094900523900219725?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [元の投稿](https://x.com/0x0SojalSec/status/2094900523900219725)
 
 ---
 

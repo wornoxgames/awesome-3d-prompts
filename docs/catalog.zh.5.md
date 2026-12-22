@@ -6,6 +6,48 @@
 
 [← 上一页](catalog.zh.4.md) · 第 5 页，共 9 页 · [下一页 →](catalog.zh.6.md)
 
+### [43 名乐手共用一个播放时钟的可播放 3D 管弦乐团](https://wandy3d.com/zh/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562.webp" width="640" alt="43 名乐手共用一个播放时钟的可播放 3D 管弦乐团"></a>
+
+**GPT-6 Astra** · 互动 · 作者 [Generator](https://x.com/groovestreetgen) · 2026-09-05
+
+从一段钢琴旋律的需求出发，GPT-6 Astra 做出 15 声部的 3D 乐团，带指挥和自由相机控制。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build a playable 3D orchestra scene in the browser. Start from an original short piano melody and expand it into a 15-part arrangement performed by 43 musicians and a conductor. Place a grand piano with its pianist near the front, string, wind and brass sections in arc formation around it, and a conductor's podium, all on a round grey stage ringed by tall pale acoustic panels against a black background. Every musician is a simple posed figure with its instrument and animates in time with its part. One shared playback clock drives all parts so the music and the movement stay in sync. Add play and pause, and camera controls to orbit, zoom and pan around the stage. Keep a neutral grey, cream and orange palette with clear soft lighting. Deliver it as a single web page with synthesized audio. Done when all 15 parts play together and the camera can circle the ensemble.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/playable-3d-orchestra-of-43-musicians-driven-by-one-playback-2096354461652488562?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/groovestreetgen/status/2096354461652488562)
+
+---
+
+### [浏览器太阳系探索器：8颗行星、20颗卫星与飞行规划器](https://wandy3d.com/zh/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
+
+<a href="https://wandy3d.com/zh/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428.webp" width="640" alt="浏览器太阳系探索器：8颗行星、20颗卫星与飞行规划器"></a>
+
+**GPT-6 Astra** · 互动 · 作者 [Andromedus](https://x.com/dzhohola) · 2026-09-05
+
+GPT-6 Astra 用 Three.js 做出太阳系：8颗行星、20颗卫星、平滑的镜头飞行，以及简易的航天飞行规划面板。
+
+<details>
+<summary>Wandy3D 制作简报</summary>
+
+```text
+Build an interactive solar system explorer that runs in the browser with Three.js and WebGL. Show the Sun, eight planets and about twenty moons on orbit lines, with textured spheres and Saturn's rings. Use a dark, minimal interface: a left list of bodies to select, a large title and a short description with key stats at the bottom of the view, and a right panel for a simplified spaceflight planner where the user picks a origin and destination and sees an estimated travel time in days. Selecting a body makes the camera glide smoothly from the system overview to a close view of it, and the user can also orbit and zoom the camera freely. Keep planets and moons moving along their orbits. Deliver a working web page with all assets loaded locally or procedurally. Done means you can fly from the Sun to Earth, its Moon and Saturn, read the stats, and get a travel estimate between two planets.
+```
+
+</details>
+
+[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/browser-solar-system-explorer-with-8-planets-and-a-flight-2096339041679442428?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/dzhohola/status/2096339041679442428)
+
+---
+
 ### [Three.js 低多边形海岛螃蟹游戏：收集水晶碎片](https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
 
 <a href="https://wandy3d.com/zh/prompts/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/low-poly-island-crab-game-in-three-js-with-crystal-shard-2096337879173591171.webp" width="640" alt="Three.js 低多边形海岛螃蟹游戏：收集水晶碎片"></a>
@@ -1041,48 +1083,6 @@ When details are unspecified, choose whatever produces the most impressive, ener
 </details>
 
 [在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/3d-sonic-style-speed-platformer-on-a-tropical-coast-in-godot-2096056285896536086?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/AiBattle_/status/2096056285896536086)
-
----
-
-### [用 Three.js 制作的 Zork 3D 动作冒险重制版](https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620.webp" width="640" alt="用 Three.js 制作的 Zork 3D 动作冒险重制版"></a>
-
-**GPT-6 Astra** · 游戏 · 作者 [Ethan Mollick](https://x.com/emollick) · 2026-09-05
-
-GPT-6 Astra 把经典文字冒险改成可玩的 3D 游戏，保留原谜题并新增战斗，所有场景都用 Three.js 构建。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build a browser-based 3D action-adventure game in Three.js that reimagines a classic 1970s text adventure. Keep the original story and puzzles, and add combat encounters. Model every environment and character procedurally in code: an open forest clearing with a white farmhouse and a boarded door, a dim living room with a rug, tables and bookcases, and a pitch-dark cellar. Use first-person movement and mouse look, an interaction prompt for items and doors, an inventory, and a text overlay that shows the location name and descriptive narration in a serif typeface. Use moody, realistic lighting with fog outdoors and near-black interiors that require a light source. Deliver a deployable web project that runs from a static host. Done means a player can walk from the house exterior inside, pick up items, descend to the cellar, and see the narration update by room.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/3d-action-adventure-remake-of-zork-built-in-three-js-2096047660662722620?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/emollick/status/2096047660662722620)
-
----
-
-### [关桥后卡车自动改道的等距 3D 配送模拟器](https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts)
-
-<a href="https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_3d_prompts"><img src="../assets/previews/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742.webp" width="640" alt="关桥后卡车自动改道的等距 3D 配送模拟器"></a>
-
-**GPT-6 Astra** · 互动 · 作者 [AgentworkflowLab](https://x.com/AgentWorkflowLa) · 2026-09-05
-
-GPT-6 Astra 在 Hermes 中做出雪镇物流模拟：关一座桥卡车改道，两座都关则无法送达，重开后恢复。
-
-<details>
-<summary>Wandy3D 制作简报</summary>
-
-```text
-Build an interactive 3D isometric delivery simulation of a small snowy town, running in the browser. Show houses, roads and two bridges in a pale blue and cream palette, with delivery trucks driving between a depot and addresses. Let the user close or reopen each bridge: trucks must reroute when one is closed, deliveries become unreachable when both are closed, and they recover when one reopens. Add a side panel with elapsed time, delivered, pending and unreachable counters, bridge toggles, a fleet speed control, a dispatch log and a delivery manifest dialog, plus pause, resume and reset buttons and a camera zoom view. Include an automated demo mode that plays the scenario. Write automated logic checks for routing and recovery. Done means all checks pass and the panel updates live.
-```
-
-</details>
-
-[在 Wandy3D 查看 ↗](https://wandy3d.com/zh/prompts/isometric-3d-delivery-simulator-where-closed-bridges-reroute-2096042360513904742?utm_source=github&utm_medium=referral&utm_campaign=awesome_3d_prompts) · [原帖](https://x.com/AgentWorkflowLa/status/2096042360513904742)
 
 ---
 
